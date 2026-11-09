@@ -1,0 +1,335 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-11-03_Ba-Dum-Bum_Goes_Your_Heart_47min.txt",
+  "title": "Ba-Dum-Bum Goes Your Heart!",
+  "date": "2026-11-03",
+  "duration": "47 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/ba-dum-bum-goes-your-heart",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/30849b3a-b398-4257-8034-b4ef00f8421f/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/30849b3a-b398-4257-8034-b4ef00f8421f/transcript?format=TextWithTimestamps&t=1793027264",
+  "summary": "Josh and Chuck (with a third co-host voice credited as iHeart Intro) tour the human heart: its size and layers, the four chambers and one-way valves, the lub-dub sounds, heart rate across life, blood vessels and blood volume, the electrical pacemaker system (SA and AV nodes, EKG waves), heart disease types (angina, heart attack vs. cardiac arrest vs. heart failure, AFib, congenital heart disease), pacemakers and their history, and artificial hearts including the Jarvik 7 and Barney Clark. The episode closes with a listener correction about the first \"It Girl\" (Evelyn Nesbitt rather than Clara Bow).",
+  "episode_kind": "full_episode",
+  "rerun_of": null,
+  "topics": [
+    "human heart",
+    "heart anatomy",
+    "heart chambers",
+    "heart valves",
+    "heartbeat sounds lub dub",
+    "heart rate by age",
+    "circulatory system",
+    "blood vessels arteries veins capillaries",
+    "cardiac blood output",
+    "sinoatrial node",
+    "atrioventricular node",
+    "heart electrical system",
+    "EKG electrocardiogram",
+    "electrolytes",
+    "heart disease",
+    "angina",
+    "heart attack vs cardiac arrest vs heart failure",
+    "atrial fibrillation AFib",
+    "congenital heart disease",
+    "pacemaker history",
+    "Wilson Greatbatch",
+    "artificial heart",
+    "Jarvik 7",
+    "Barney Clark",
+    "Leif Stenberg",
+    "total artificial heart",
+    "listener mail correction",
+    "Evelyn Nesbitt It Girl"
+  ],
+  "entities": [
+    {
+      "name": "Jarvik 7",
+      "type": "other"
+    },
+    {
+      "name": "Barney Clark",
+      "type": "person"
+    },
+    {
+      "name": "William DeVries",
+      "type": "person"
+    },
+    {
+      "name": "Wilson Greatbatch",
+      "type": "person"
+    },
+    {
+      "name": "Leif Stenberg",
+      "type": "person"
+    },
+    {
+      "name": "Evelyn Nesbitt",
+      "type": "person"
+    },
+    {
+      "name": "Clara Bow",
+      "type": "person"
+    },
+    {
+      "name": "Dave Twiss",
+      "type": "person"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:01",
+      "end": "00:02:00",
+      "kind": "intro",
+      "title": "Opening banter and anatomy lesson setup",
+      "summary": "Josh and Chuck joke about school anatomy lessons and Josh's second-grade teacher, then introduce the heart topic and ask whether anyone has held a beating heart.",
+      "topics": [
+        "opening banter",
+        "heart introduction"
+      ]
+    },
+    {
+      "start": "00:02:00",
+      "end": "00:06:00",
+      "kind": "content",
+      "title": "Heart health stats and personal screening stories",
+      "summary": "The hosts cite heart disease as a leading US cause of death with daily death figures for several countries, discuss the drop in heart attack death rates alongside more people living with chronic conditions, and share personal stories about heart screenings and arterial scores.",
+      "topics": [
+        "heart disease statistics",
+        "heart attack death rates",
+        "heart screening",
+        "AFib family history",
+        "arterial score"
+      ]
+    },
+    {
+      "start": "00:06:00",
+      "end": "00:08:00",
+      "kind": "content",
+      "title": "Physical description of the heart",
+      "summary": "The heart is described as a hollow, cone-shaped muscle between the lungs behind the sternum, about fist-sized, with its apex pointing down and to the left. Typical weights for men and women are given, and the layers are named: endocardium, myocardium, and pericardium.",
+      "topics": [
+        "heart size and location",
+        "heart layers",
+        "endocardium myocardium pericardium"
+      ]
+    },
+    {
+      "start": "00:08:00",
+      "end": "00:12:00",
+      "kind": "content",
+      "title": "Four chambers, valves, and blood flow direction",
+      "summary": "The four chambers are explained: the right atrium and right ventricle handle oxygen-poor blood going to the lungs, and the left atrium and left ventricle handle oxygen-rich blood going to the body. One-way valves prevent backflow, and the left ventricle is the thickest. The lub-dub sounds are attributed to valves closing rather than muscle contraction.",
+      "topics": [
+        "heart chambers",
+        "atria and ventricles",
+        "one-way heart valves",
+        "lub-dub heart sounds",
+        "pulmonary and systemic circulation"
+      ]
+    },
+    {
+      "start": "00:12:00",
+      "end": "00:15:15",
+      "kind": "content",
+      "title": "Heart rate and beats over a lifetime",
+      "summary": "Average resting heart rate is about 72 beats per minute, with roughly 100,000 beats a day and about 38 million a year. Heart rate changes with age, peaking in early infancy and dropping through childhood to an adult range of about 60 to 100, with smaller hearts needing to beat faster.",
+      "topics": [
+        "resting heart rate",
+        "heart rate by age",
+        "beats per lifetime",
+        "infant heart rate"
+      ]
+    },
+    {
+      "start": "00:15:15",
+      "end": "00:15:43",
+      "kind": "ad",
+      "title": "Break",
+      "summary": "Mid-episode break.",
+      "topics": [
+        "break"
+      ]
+    },
+    {
+      "start": "00:15:43",
+      "end": "00:20:20",
+      "kind": "content",
+      "title": "Blood vessels and blood volume",
+      "summary": "Veins carry blood back to the heart, arteries carry it out, and capillaries connect them. Arteries have muscular walls while veins rely on valves. The aorta and vena cavae are named. The heart pumps about 2.4 ounces (70 mL) per beat, roughly 5 liters per minute and about 7,200 liters per day.",
+      "topics": [
+        "veins arteries capillaries",
+        "aorta",
+        "superior and inferior vena cava",
+        "cardiac output",
+        "blood volume pumped per day"
+      ]
+    },
+    {
+      "start": "00:20:20",
+      "end": "00:21:20",
+      "kind": "content",
+      "title": "Listener-aside on Josh's article edits",
+      "summary": "Chuck and the other host comment on Josh's humorous and profane edits to scripts and whether they might be read aloud someday.",
+      "topics": [
+        "show production asides"
+      ]
+    },
+    {
+      "start": "00:21:20",
+      "end": "00:24:40",
+      "kind": "content",
+      "title": "Electrolytes and pacemaker cells",
+      "summary": "The heartbeat starts from pacemaker cells in nodes that use electrolytes such as sodium, potassium, calcium, chlorine, and magnesium to generate electrical impulses. The hosts discuss whether electrolyte drinks are oversold, with a joke about salt blocks and deer.",
+      "topics": [
+        "electrolytes",
+        "pacemaker cells",
+        "electrical impulses in the heart",
+        "electrolyte drinks"
+      ]
+    },
+    {
+      "start": "00:24:40",
+      "end": "00:27:20",
+      "kind": "content",
+      "title": "Cardiac conduction system and arrhythmia",
+      "summary": "The electrical impulse moves from the atria to the ventricles in under a second. The sinoatrial node is the main pacemaker, with the atrioventricular node as backup. Problems with timing can cause arrhythmia. Autonomic nerves adjust heart rate, and the fight-or-flight response speeds the heart.",
+      "topics": [
+        "sinoatrial node",
+        "atrioventricular node",
+        "arrhythmia",
+        "autonomic nervous system heart rate",
+        "fight or flight heart"
+      ]
+    },
+    {
+      "start": "00:27:20",
+      "end": "00:29:03",
+      "kind": "content",
+      "title": "EKG waves",
+      "summary": "The P wave, QRS complex, and T wave on an electrocardiogram (EKG) are described as showing atrial contraction, ventricular activation, and ventricular relaxation.",
+      "topics": [
+        "EKG",
+        "electrocardiogram",
+        "P wave QRS T wave"
+      ]
+    },
+    {
+      "start": "00:29:03",
+      "end": "00:29:37",
+      "kind": "ad",
+      "title": "Break",
+      "summary": "Mid-episode break.",
+      "topics": [
+        "break"
+      ]
+    },
+    {
+      "start": "00:29:37",
+      "end": "00:34:00",
+      "kind": "content",
+      "title": "Coronary disease, angina, heart attack, cardiac arrest, and heart failure",
+      "summary": "Plaque buildup and arteriosclerosis are described as early heart disease. Partial coronary blockage causes angina, and complete blockage can cause heart attack. The hosts distinguish heart attack (circulation blockage), cardiac arrest (electrical stop), and heart failure (chronic weakened or stiff muscle). A Life Alert ad joke is included.",
+      "topics": [
+        "coronary artery disease",
+        "plaque and arteriosclerosis",
+        "angina",
+        "heart attack",
+        "cardiac arrest",
+        "heart failure"
+      ]
+    },
+    {
+      "start": "00:34:00",
+      "end": "00:35:13",
+      "kind": "content",
+      "title": "Atrial fibrillation",
+      "summary": "AFib is an irregular rhythm where the atria do not follow the normal beat. It is not dangerous in itself but can raise the risk of heart failure and stroke through clots. Screening is advised, especially with family history.",
+      "topics": [
+        "atrial fibrillation",
+        "AFib risk of stroke",
+        "arrhythmia screening"
+      ]
+    },
+    {
+      "start": "00:35:13",
+      "end": "00:36:00",
+      "kind": "content",
+      "title": "Congenital heart disease",
+      "summary": "Congenital heart disease is a heart condition present at birth, with septal defects (holes in the heart) cited as among the most common. Some cases need no treatment.",
+      "topics": [
+        "congenital heart disease",
+        "septal defects",
+        "heart birth defects"
+      ]
+    },
+    {
+      "start": "00:36:00",
+      "end": "00:39:29",
+      "kind": "content",
+      "title": "Pacemakers and their history",
+      "summary": "Heart treatments include medication and pacemakers. The first pacemaker implant is cited as 1958. A pacemaker is a battery-powered device with circuitry and wires, implanted near the upper chest. Wilson Greatbatch is credited with inventing the first pacemaker. Battery life is discussed along with the idea of motion-charged batteries and temporary pacemakers.",
+      "topics": [
+        "pacemaker",
+        "pacemaker history 1958",
+        "Wilson Greatbatch",
+        "pacemaker battery life",
+        "temporary pacemaker"
+      ]
+    },
+    {
+      "start": "00:39:29",
+      "end": "00:44:28",
+      "kind": "content",
+      "title": "Artificial hearts and the Jarvik 7",
+      "summary": "Artificial hearts replace failing ventricles as a bridge to transplant, with the first in 1982. Dr. Barney Clark lived about 112 days with a Jarvik 7 designed by William DeVries. Other recipients followed, with a large external power unit. Leif Stenberg, a Swedish crime boss, argued he was legally dead under Swedish law. Newer continuous-flow designs and total artificial hearts are discussed.",
+      "topics": [
+        "artificial heart",
+        "Jarvik 7",
+        "Barney Clark",
+        "William DeVries",
+        "total artificial heart",
+        "continuous flow heart pump",
+        "Leif Stenberg legal case"
+      ]
+    },
+    {
+      "start": "00:44:28",
+      "end": "00:45:17",
+      "kind": "content",
+      "title": "Heart disease in women",
+      "summary": "The hosts note that heart issues are often framed as male, while women also need heart screenings and care.",
+      "topics": [
+        "women and heart disease",
+        "heart screenings"
+      ]
+    },
+    {
+      "start": "00:45:17",
+      "end": "00:46:03",
+      "kind": "listener_mail",
+      "title": "Listener correction on the first It Girl",
+      "summary": "A listener named Dave Twiss corrects the hosts: Clara Bow was in the film It, but the first It Girl was Evelyn Nesbitt. The hosts respond.",
+      "topics": [
+        "listener mail",
+        "It Girl",
+        "Clara Bow",
+        "Evelyn Nesbitt"
+      ]
+    },
+    {
+      "start": "00:46:03",
+      "end": "00:47:00",
+      "kind": "outro",
+      "title": "Sign-off and listener mail instructions",
+      "summary": "The hosts invite listeners to send corrections by email and close the episode with the standard credit.",
+      "topics": [
+        "sign-off",
+        "listener email"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 20204,
+    "output_tokens": 4079
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-11-05_The_Wilmington_Massacre_43min.txt",
+  "title": "The Wilmington Massacre",
+  "date": "2026-11-05",
+  "duration": "43 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/the-wilmington-massacre",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/99503c59-d34b-4493-949c-b4f8013dd5cc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/99503c59-d34b-4493-949c-b4f8013dd5cc/transcript?format=TextWithTimestamps&t=1793820667",
+  "summary": "Josh and Chuck cover the 1898 Wilmington Massacre and coup in Wilmington, North Carolina. They trace the rise of the Fusionist coalition of Populists and Republicans that elected a Republican governor and Black officials, the Democratic white supremacy campaign led by Furnifold Simmons, the newspaper attacks on the Daily Record and editor Alex Manley, Red Shirt intimidation before and on election day, the post-election \"Wilmington Declaration of Independence\" and ultimatum to Black city leaders, the November 10 mob attack that burned the Daily Record and killed Black residents in Brooklyn, the aftermath including disenfranchisement, Jim Crow laws, a cover-up narrated by Alfred Waddell, and later historical reckoning. The episode ends with a listener mail segment from Steph and Jude.",
+  "episode_kind": "full_episode",
+  "rerun_of": null,
+  "topics": [
+    "Wilmington Massacre",
+    "1898 Wilmington coup",
+    "Wilmington race riot",
+    "Fusionist movement",
+    "Populist Party",
+    "white supremacy campaign North Carolina",
+    "Red Shirts",
+    "Daily Record newspaper",
+    "Alex Manley",
+    "Alfred Moore Waddell",
+    "Wilmington Declaration of Independence",
+    "1898 North Carolina election",
+    "voter suppression",
+    "disenfranchisement North Carolina",
+    "George H. White congressman",
+    "Furnifold Simmons",
+    "Josephus Daniels News and Observer",
+    "Jim Crow South",
+    "Reconstruction",
+    "Helen Gray Edmonds",
+    "Tulsa massacre comparison",
+    "Black political power post-Reconstruction",
+    "lynching",
+    "North Carolina history"
+  ],
+  "entities": [
+    {
+      "name": "Wilmington Massacre",
+      "type": "event"
+    },
+    {
+      "name": "Wilmington, North Carolina",
+      "type": "place"
+    },
+    {
+      "name": "Fusionist movement",
+      "type": "organization"
+    },
+    {
+      "name": "Populist Party",
+      "type": "organization"
+    },
+    {
+      "name": "Red Shirts",
+      "type": "organization"
+    },
+    {
+      "name": "Daily Record",
+      "type": "work"
+    },
+    {
+      "name": "Alex Manley",
+      "type": "person"
+    },
+    {
+      "name": "Alfred Moore Waddell",
+      "type": "person"
+    },
+    {
+      "name": "Furnifold M. Simmons",
+      "type": "person"
+    },
+    {
+      "name": "Josephus Daniels",
+      "type": "person"
+    },
+    {
+      "name": "Daniel L. Russell",
+      "type": "person"
+    },
+    {
+      "name": "George H. White",
+      "type": "person"
+    },
+    {
+      "name": "Rebecca Latimer Felton",
+      "type": "person"
+    },
+    {
+      "name": "Daniel Wright",
+      "type": "person"
+    },
+    {
+      "name": "George Roundtree",
+      "type": "person"
+    },
+    {
+      "name": "Helen Gray Edmonds",
+      "type": "person"
+    },
+    {
+      "name": "Wilmington Declaration of Independence",
+      "type": "event"
+    },
+    {
+      "name": "Tulsa massacre",
+      "type": "event"
+    },
+    {
+      "name": "Raleigh News and Observer",
+      "type": "organization"
+    },
+    {
+      "name": "Wilmington Light Infantry",
+      "type": "organization"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:01",
+      "end": "00:02:30",
+      "kind": "intro",
+      "title": "Opening and framing",
+      "summary": "Hosts introduce the episode as a dark chapter of American history: a white supremacist mob's 1898 coup in Wilmington, North Carolina, and its parallels to the Tulsa massacre and recent events.",
+      "topics": [
+        "Wilmington coup",
+        "Tulsa massacre comparison"
+      ]
+    },
+    {
+      "start": "00:02:30",
+      "end": "00:07:20",
+      "kind": "content",
+      "title": "Fusionist coalition and its electoral success",
+      "summary": "The Populists and Republicans formed the Fusionist coalition, which won elections in 1894 to 1896, electing Daniel L. Russell as governor and George H. White to Congress. The hosts note the Democratic wealthy elites' opposition and the later drought of Black congresspeople in North Carolina.",
+      "topics": [
+        "Fusionist movement",
+        "Populist Party",
+        "George H. White",
+        "Daniel L. Russell",
+        "Reconstruction"
+      ]
+    },
+    {
+      "start": "00:07:20",
+      "end": "00:09:20",
+      "kind": "content",
+      "title": "Wilmington's multiracial civic life",
+      "summary": "Wilmington, the largest municipality in North Carolina with about 20,000 people and a Black majority, had Black officials, doctors, banks and businesses, though still within Jim Crow limits.",
+      "topics": [
+        "Wilmington demographics",
+        "Black officials in Wilmington",
+        "Black-owned banks"
+      ]
+    },
+    {
+      "start": "00:09:20",
+      "end": "00:12:15",
+      "kind": "content",
+      "title": "White backlash and the white supremacy campaign",
+      "summary": "Wealthy white opposition grew, and Furnifold Simmons launched a organized white supremacy campaign. Newspapers framed the issue as race to win back working-class white voters.",
+      "topics": [
+        "white supremacy campaign",
+        "Furnifold Simmons",
+        "white backlash",
+        "class and race politics"
+      ]
+    },
+    {
+      "start": "00:12:15",
+      "end": "00:16:00",
+      "kind": "content",
+      "title": "News and Observer and the Daily Record",
+      "summary": "The News and Observer, edited by Josephus Daniels, ran slanted stories against Black North Carolinians. Alex Manley, editor of the Black newspaper the Daily Record, responded by writing about sexual violence by white men, prompting advertiser withdrawal, eviction, and death threats. The Rebecca Latimer Felton speech is mentioned as context.",
+      "topics": [
+        "Daily Record",
+        "Alex Manley",
+        "Josephus Daniels",
+        "News and Observer",
+        "Rebecca Latimer Felton",
+        "press propaganda"
+      ]
+    },
+    {
+      "start": "00:16:00",
+      "end": "00:18:00",
+      "kind": "ad",
+      "title": "Break",
+      "summary": "Short break before the next segment.",
+      "topics": [
+        "break"
+      ]
+    },
+    {
+      "start": "00:18:00",
+      "end": "00:19:00",
+      "kind": "content",
+      "title": "1898 Democratic convention and Red Shirts",
+      "summary": "The 1898 state Democratic convention embraced the white supremacy campaign. The Red Shirts, a clan-like group from South Carolina, intimidated and attacked Black voters.",
+      "topics": [
+        "Red Shirts",
+        "1898 Democratic convention",
+        "voter intimidation"
+      ]
+    },
+    {
+      "start": "00:19:00",
+      "end": "00:21:45",
+      "kind": "content",
+      "title": "Alfred Waddell and the secret cabals",
+      "summary": "Alfred Moore Waddell became the public face of the movement while secret groups, the Elite Nine and Group Six, directed it. Waddell gave intimidating speeches, including threats to choke the Cape Fear River with carcasses, and spread rhetoric about a supposed Black uprising.",
+      "topics": [
+        "Alfred Moore Waddell",
+        "Elite Nine",
+        "Group Six",
+        "Cape Fear River threat",
+        "white supremacist rhetoric"
+      ]
+    },
+    {
+      "start": "00:21:45",
+      "end": "00:23:30",
+      "kind": "content",
+      "title": "Pre-election terror and election day",
+      "summary": "Red Shirts patrolled Wilmington, fired into homes and a school and stabbed Black men. A torch parade rally was held. On election day, voters were blocked, and Governor Russell was nearly lynched on his train back from voting, hiding in the mail car.",
+      "topics": [
+        "election day violence",
+        "Governor Russell train attack",
+        "torch rally",
+        "voter intimidation 1898"
+      ]
+    },
+    {
+      "start": "00:23:30",
+      "end": "00:24:55",
+      "kind": "content",
+      "title": "Ballot fraud and election results",
+      "summary": "White county registrars replaced Republican ballots, and a precinct recorded more Democratic votes than registered voters. The fusionist majority in Wilmington flipped and statewide the coalition was dismantled.",
+      "topics": [
+        "ballot fraud 1898",
+        "election results",
+        "fusionist defeat"
+      ]
+    },
+    {
+      "start": "00:24:55",
+      "end": "00:26:00",
+      "kind": "content",
+      "title": "Wilmington Declaration of Independence",
+      "summary": "After the election on November 9, white supremacist leaders called a meeting at the courthouse where Waddell read the White Declaration of Independence, calling to end Black rule, and demanded the newspaper be shut and officials removed. About 450 people signed on.",
+      "topics": [
+        "Wilmington Declaration of Independence",
+        "November 9 1898",
+        "white supremacist meeting"
+      ]
+    },
+    {
+      "start": "00:26:00",
+      "end": "00:28:31",
+      "kind": "content",
+      "title": "Ultimatum to Black city leaders",
+      "summary": "Waddell summoned 32 Black city leaders, read them the declaration and gave a deadline of 7:30 the next morning. They complied in writing, but the response was sent by post and did not reach Waddell by the deadline.",
+      "topics": [
+        "ultimatum",
+        "Black city leaders",
+        "compliance letter"
+      ]
+    },
+    {
+      "start": "00:28:31",
+      "end": "00:30:30",
+      "kind": "ad",
+      "title": "Break",
+      "summary": "Short break before the massacre discussion.",
+      "topics": [
+        "break"
+      ]
+    },
+    {
+      "start": "00:28:35",
+      "end": "00:31:10",
+      "kind": "content",
+      "title": "November 10 mob and Daily Record burning",
+      "summary": "About 500 white men assembled at the Wilmington Light Infantry Armory and marched on the Daily Record, which was burned after its editor had fled. Some reports say up to 2,000 men joined.",
+      "topics": [
+        "Wilmington Light Infantry",
+        "Daily Record burning",
+        "November 10 1898",
+        "Lieutenant Colonel Walker Taylor"
+      ]
+    },
+    {
+      "start": "00:30:30",
+      "end": "00:32:00",
+      "kind": "content",
+      "title": "Attack on Brooklyn and killings",
+      "summary": "The mob moved to the Black Brooklyn neighborhood near the waterfront, shooting into homes and businesses toward a cotton facility. Militia joined in, and Daniel Wright was shot in the back after being told to run. Black churches were ransacked.",
+      "topics": [
+        "Brooklyn neighborhood Wilmington",
+        "Daniel Wright killing",
+        "Gatling gun",
+        "Hotchkiss gun",
+        "indiscriminate killing"
+      ]
+    },
+    {
+      "start": "00:32:00",
+      "end": "00:33:58",
+      "kind": "content",
+      "title": "Death toll and flight of residents",
+      "summary": "Estimates of the dead range from 14 (coroner) to 60 (2006 state report) to as many as 300. Victims were all Black. Many residents fled to swamps, woods and a cemetery, and roughly 10 percent of Black residents left the city.",
+      "topics": [
+        "death toll Wilmington massacre",
+        "Black residents fled",
+        "2006 state report"
+      ]
+    },
+    {
+      "start": "00:33:58",
+      "end": "00:36:40",
+      "kind": "content",
+      "title": "Aftermath: disenfranchisement and Jim Crow",
+      "summary": "Black voters were disenfranchised, Black businesses closed, the city became majority white by 1900, and no one was prosecuted. George Roundtree introduced a 1901 amendment to eliminate the Black vote, which passed; registered Black voters fell from 125,000 in 1896 to 6,000 in 1902; Jim Crow laws followed.",
+      "topics": [
+        "disenfranchisement",
+        "George Roundtree",
+        "1901 suffrage amendment",
+        "Jim Crow laws",
+        "no prosecutions"
+      ]
+    },
+    {
+      "start": "00:36:40",
+      "end": "00:40:57",
+      "kind": "content",
+      "title": "Cover-up, naming, and historical reckoning",
+      "summary": "Newspapers and Waddell denied or whitewashed the events, calling it a unanimous white uprising. It was called the Wilmington race riot until a 2000 commission called it a massacre, drawing on Helen Gray Edmonds' 1951 book and a 2010 PBS documentary. Waddell's false claims of a Black armed attack became official narrative.",
+      "topics": [
+        "cover-up",
+        "Helen Gray Edmonds",
+        "race riot naming",
+        "2000 commission",
+        "American Coup PBS documentary"
+      ]
+    },
+    {
+      "start": "00:40:57",
+      "end": "00:41:17",
+      "kind": "intro",
+      "title": "Transition and levity",
+      "summary": "Brief banter after the heavy material, then transition to listener mail.",
+      "topics": [
+        "banter"
+      ]
+    },
+    {
+      "start": "00:41:17",
+      "end": "00:42:34",
+      "kind": "listener_mail",
+      "title": "Listener mail from Steph and Jude",
+      "summary": "A listener writes that she has listened to the show since pregnancy, and her son, now 16, grew up with it. The hosts thank them and invite more listener stories.",
+      "topics": [
+        "listener mail",
+        "listener story"
+      ]
+    },
+    {
+      "start": "00:42:34",
+      "end": "00:42:40",
+      "kind": "outro",
+      "title": "Sign-off",
+      "summary": "Credits and closing line.",
+      "topics": [
+        "sign-off"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 14791,
+    "output_tokens": 4428
+  }
+}

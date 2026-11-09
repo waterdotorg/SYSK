@@ -1,0 +1,190 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-11-04_Short_Stuff_Weather_Balloons_14min.txt",
+  "title": "Short Stuff: Weather Balloons",
+  "date": "2026-11-04",
+  "duration": "14 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-weather-balloons",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/c7779fc4-34d1-4743-a8b5-b4ef013fc89b/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/c7779fc4-34d1-4743-a8b5-b4ef013fc89b/transcript?format=TextWithTimestamps&t=1793043488",
+  "summary": "Short Stuff episode on weather balloons. Josh and Chuck (with Jerry sitting in for Dave) explain the components of a radiosonde: a shoebox-sized package with a thermistor (thermometer), a humidity sensor using lithium chloride, an aneroid barometer for air pressure, and a radio transmitter that relays data to the ground while the balloon, filled with helium or hydrogen, rises toward the stratosphere and bursts. They compare this to earlier kite and airplane methods, discuss launch frequency and cost in the US and worldwide, the value of high-altitude data for forecasting storms and tornadoes, the litter problem and the National Weather Service return program, and close with the story of Larry Walters, the 1982 Los Angeles lawn chair flight lifted by weather balloons.",
+  "episode_kind": "short_stuff",
+  "rerun_of": null,
+  "topics": [
+    "weather balloons",
+    "radiosonde",
+    "weather balloon launches",
+    "upper air sounding",
+    "thermistor",
+    "humidity sensor",
+    "aneroid barometer",
+    "radio transmitter weather data",
+    "stratosphere",
+    "helium vs hydrogen balloons",
+    "Hindenburg",
+    "National Weather Service",
+    "weather forecasting",
+    "tornado prediction",
+    "weather balloon litter",
+    "lawn chair balloon flight",
+    "Larry Walters",
+    "kites weather observation",
+    "meteorology instruments",
+    "Short Stuff"
+  ],
+  "entities": [
+    {
+      "name": "Larry Walters",
+      "type": "person"
+    },
+    {
+      "name": "Tristan Hopper",
+      "type": "person"
+    },
+    {
+      "name": "National Weather Service",
+      "type": "organization"
+    },
+    {
+      "name": "radiosonde",
+      "type": "other"
+    },
+    {
+      "name": "Hindenburg",
+      "type": "event"
+    },
+    {
+      "name": "Los Angeles",
+      "type": "place"
+    },
+    {
+      "name": "Long Beach",
+      "type": "place"
+    },
+    {
+      "name": "Rocky Mountains",
+      "type": "place"
+    },
+    {
+      "name": "stratosphere",
+      "type": "place"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:01",
+      "end": "00:00:20",
+      "kind": "intro",
+      "title": "Welcome",
+      "summary": "Josh introduces the Short Stuff episode, with Chuck and Jerry sitting in for Dave.",
+      "topics": [
+        "Short Stuff",
+        "show introduction"
+      ]
+    },
+    {
+      "start": "00:00:20",
+      "end": "00:04:36",
+      "kind": "content",
+      "title": "Weather balloon components",
+      "summary": "The hosts describe a weather balloon payload called a radiosonde: a thermistor thermometer, a lithium chloride humidity sensor, an aneroid barometer for air pressure, and a radio transmitter that sends data to the ground. The balloon swells as it rises and bursts, and a small parachute lowers the instrument package.",
+      "topics": [
+        "radiosonde",
+        "thermistor",
+        "humidity sensor",
+        "aneroid barometer",
+        "radio transmitter weather data"
+      ]
+    },
+    {
+      "start": "00:04:36",
+      "end": "00:04:45",
+      "kind": "ad",
+      "title": "Break",
+      "summary": "Brief break between segments.",
+      "topics": [
+        "break"
+      ]
+    },
+    {
+      "start": "00:04:45",
+      "end": "00:08:26",
+      "kind": "content",
+      "title": "Altitude, cost, launches and gas choice",
+      "summary": "The balloons reach the stratosphere, around 18 miles, before bursting; the hosts say the data is near real time, unlike earlier kite and airplane methods. Launches cost a few hundred dollars and happen about 67,000 to 68,000 times a year in the US, from 92 stations, with more than 900 stations worldwide. The balloon is made of neoprene and filled with helium or hydrogen; hydrogen is cheaper and lifts better but is flammable, as in the Hindenburg.",
+      "topics": [
+        "stratosphere",
+        "weather balloon launch frequency",
+        "balloon cost",
+        "helium vs hydrogen balloons",
+        "neoprene balloon",
+        "Hindenburg"
+      ]
+    },
+    {
+      "start": "00:08:26",
+      "end": "00:09:23",
+      "kind": "content",
+      "title": "Forecasting storms and balloon litter",
+      "summary": "High-altitude data helps spot developing thunderstorms and tornadoes earlier than ground observations allow. The hosts note that spent balloons become litter that can travel hundreds of miles, and that finders can mail the radiosonde back to the National Weather Service for reuse.",
+      "topics": [
+        "tornado prediction",
+        "weather forecasting",
+        "weather balloon litter",
+        "National Weather Service",
+        "radiosonde return program"
+      ]
+    },
+    {
+      "start": "00:09:23",
+      "end": "00:09:40",
+      "kind": "content",
+      "title": "Returned radiosonde joke",
+      "summary": "Josh and Chuck joke about the National Weather Service sending a T-shirt to people who return a radiosonde; Chuck says he wants to find one.",
+      "topics": [
+        "National Weather Service",
+        "radiosonde return program"
+      ]
+    },
+    {
+      "start": "00:09:40",
+      "end": "00:12:06",
+      "kind": "content",
+      "title": "Larry Walters lawn chair flight",
+      "summary": "The hosts recount Larry Walters, a Los Angeles truck driver who in July 1982 attached 42 weather balloons to a lawn chair to float toward the Rocky Mountains. He reached about 16,000 feet, then shot some balloons with an air gun to descend and landed in a Long Beach backyard. Chuck mentions a photo of the flight.",
+      "topics": [
+        "Larry Walters",
+        "lawn chair balloon flight",
+        "1982 Los Angeles",
+        "Long Beach landing"
+      ]
+    },
+    {
+      "start": "00:12:06",
+      "end": "00:13:03",
+      "kind": "content",
+      "title": "Dissociation tangent",
+      "summary": "Josh jokes about how he would have screamed during a lawn chair flight, and then says he dissociated during an earlier joke by Chuck about the most important component.",
+      "topics": [
+        "lawn chair flight humor",
+        "episode banter"
+      ]
+    },
+    {
+      "start": "00:13:03",
+      "end": "00:13:21",
+      "kind": "outro",
+      "title": "Sign-off",
+      "summary": "Banter closes the episode, followed by the iHeartRadio production credit.",
+      "topics": [
+        "outro",
+        "iHeartRadio"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 6532,
+    "output_tokens": 2160
+  }
+}
