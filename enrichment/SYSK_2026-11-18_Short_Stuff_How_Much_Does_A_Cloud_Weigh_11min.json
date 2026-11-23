@@ -1,0 +1,173 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-11-18_Short_Stuff_How_Much_Does_A_Cloud_Weigh_11min.txt",
+  "title": "Short Stuff: How Much Does A Cloud Weigh",
+  "date": "2026-11-18",
+  "duration": "11 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-how-much-does-a-cloud-weigh",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/e606278c-ca73-402c-a8cb-b4f60147a1a4/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e606278c-ca73-402c-a8cb-b4f60147a1a4/transcript?format=TextWithTimestamps&t=1793649243",
+  "summary": "Short Stuff episode on how much a cloud weighs. Josh and Chuck explain estimating a cumulus cloud's weight from its volume and water vapor density (about 0.5 grams per cubic meter, roughly 1.1 million pounds or 551 tons for a one-cubic-kilometer cumulus cloud). They discuss why clouds stay aloft despite their weight (mass spread over billions of vapor particles, slow descent, rising and cooling air causing condensation), why clouds appear to have edges (the boundary between cold and warm air), how droplets grow heavy enough to fall as precipitation, why cumulonimbus clouds produce big raindrops, and clouds' role in regulating Earth's temperature. The episode closes with off-topic banter about cloud watching and the sign-off.",
+  "episode_kind": "short_stuff",
+  "rerun_of": null,
+  "topics": [
+    "how much does a cloud weigh",
+    "cloud weight estimate",
+    "cumulus cloud",
+    "water vapor mass",
+    "cloud volume calculation",
+    "why clouds float",
+    "cloud condensation",
+    "rising warm air cooling",
+    "cloud edges boundary",
+    "precipitation formation",
+    "cumulonimbus clouds",
+    "raindrop size",
+    "clouds and Earth temperature regulation",
+    "clouds reflect solar radiation",
+    "convection and clouds",
+    "cloud watching",
+    "Short Stuff"
+  ],
+  "entities": [
+    {
+      "name": "cumulus cloud",
+      "type": "other"
+    },
+    {
+      "name": "cumulonimbus cloud",
+      "type": "other"
+    },
+    {
+      "name": "fog",
+      "type": "other"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:04",
+      "end": "00:01:00",
+      "kind": "intro",
+      "title": "Opening banter",
+      "summary": "Josh and Chuck, with Jerry sitting in for Dave, introduce the Short Stuff topic of how much a cloud weighs and thank their sources.",
+      "topics": [
+        "Short Stuff",
+        "cloud weight introduction"
+      ]
+    },
+    {
+      "start": "00:01:00",
+      "end": "00:02:31",
+      "kind": "content",
+      "title": "Estimating a cloud's weight",
+      "summary": "A one-cubic-kilometer cumulus cloud could weigh about 1.1 million pounds of water vapor. Using a density of half a gram per cubic meter, the hosts work out roughly 500 million grams, or 551 tons.",
+      "topics": [
+        "cumulus cloud weight",
+        "water vapor density",
+        "cloud volume calculation",
+        "1.1 million pounds cloud"
+      ]
+    },
+    {
+      "start": "00:02:31",
+      "end": "00:03:14",
+      "kind": "content",
+      "title": "Cloud math and droplets",
+      "summary": "Chuck jokes that the math was not done by the hosts. He notes that cloud droplets are too light to fall until they combine with other droplets.",
+      "topics": [
+        "cloud math",
+        "water droplets falling",
+        "precipitation"
+      ]
+    },
+    {
+      "start": "00:03:14",
+      "end": "00:05:20",
+      "kind": "content",
+      "title": "Why clouds stay aloft",
+      "summary": "Even though water vapor is heavier than air, a cloud's mass is spread across billions of particles that descend very slowly. Rising warm air that expands and cools leads to condensation and droplet formation.",
+      "topics": [
+        "why clouds float",
+        "mass spread over particles",
+        "rising air cooling",
+        "condensation",
+        "saturation"
+      ]
+    },
+    {
+      "start": "00:05:20",
+      "end": "00:06:03",
+      "kind": "ad",
+      "title": "Break and transition",
+      "summary": "The hosts take a break and return; a Stuff You Should Know promo plays.",
+      "topics": [
+        "break"
+      ]
+    },
+    {
+      "start": "00:06:03",
+      "end": "00:07:00",
+      "kind": "intro",
+      "title": "Cloud watching banter",
+      "summary": "Josh and Chuck chat about looking at clouds, including lying on their backs to watch them.",
+      "topics": [
+        "cloud watching",
+        "banter"
+      ]
+    },
+    {
+      "start": "00:07:00",
+      "end": "00:08:15",
+      "kind": "content",
+      "title": "Cloud edges and precipitation",
+      "summary": "Clouds only look like they have edges because of the gradient and boundary between cold and warm air, much like fog. Droplets eventually grow heavy enough to fall as rain or frozen precipitation.",
+      "topics": [
+        "cloud edges",
+        "fog",
+        "temperature boundary",
+        "precipitation"
+      ]
+    },
+    {
+      "start": "00:08:15",
+      "end": "00:09:16",
+      "kind": "content",
+      "title": "Cumulonimbus and raindrop size",
+      "summary": "Bigger, darker clouds hold more condensing vapor, letting raindrops grow larger before falling. The hosts are unsure whether darkness comes from density or from nucleation particles.",
+      "topics": [
+        "cumulonimbus",
+        "raindrop size",
+        "dark clouds",
+        "nucleation"
+      ]
+    },
+    {
+      "start": "00:09:16",
+      "end": "00:10:11",
+      "kind": "content",
+      "title": "Clouds and Earth's climate",
+      "summary": "Clouds reflect solar radiation and trap heat, regulating Earth's temperature. Convection from escaping heat helps keep clouds aloft.",
+      "topics": [
+        "clouds reflect sunlight",
+        "clouds trap heat",
+        "climate regulation",
+        "convection"
+      ]
+    },
+    {
+      "start": "00:10:11",
+      "end": "00:10:19",
+      "kind": "outro",
+      "title": "Sign-off",
+      "summary": "Josh says the short stuff is out, and the show's production and podcast credits are read.",
+      "topics": [
+        "sign-off"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 5499,
+    "output_tokens": 1910
+  }
+}
