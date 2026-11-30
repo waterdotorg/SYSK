@@ -1,0 +1,408 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-11-24_Protein_Yes_But_How_Much_46min.txt",
+  "title": "Protein: Yes, But How Much?",
+  "date": "2026-11-24",
+  "duration": "46 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/protein-yes-but-how-much",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a007c4ee-5dbf-419c-b37e-b500010db27d/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a007c4ee-5dbf-419c-b37e-b500010db27d/transcript?format=TextWithTimestamps&t=1794500971",
+  "summary": "Hosts Josh and Chuck (with Jerry and writer Kate Kirshner's research) explain proteins: their role in the body (about 42% of body mass excluding water, collagen, keratin, enzymes, receptors), amino acids and the nine essential amino acids, complete vs. incomplete protein myth (Frances Moore Lappe's Diet for a Small Planet, 1971), plant vs. animal protein, historical protein craze from Justus von Liebig's meat extract, kwashiorkor, the RDA change from 0.8 g/kg to roughly 1.0 g/kg under HHS, protein and strength training for muscle protein synthesis and sarcopenia, kidney and liver concerns, supplement labeling and health halo marketing (protein snacks, protein vodka), seafood omega-3s, leucine and red meat and plaque, and a study suggesting the body can use more than 20 grams of protein per sitting. Ends with listener mail about the Canadian tuxedo and Claxies Denimworks.",
+  "episode_kind": "full_episode",
+  "rerun_of": null,
+  "topics": [
+    "protein",
+    "proteins in the body",
+    "amino acids",
+    "essential amino acids",
+    "complete protein",
+    "incomplete protein myth",
+    "plant protein",
+    "animal protein",
+    "protein craze",
+    "Justus von Liebig",
+    "meat extract",
+    "kwashiorkor",
+    "recommended daily allowance protein",
+    "RDA protein",
+    "protein intake",
+    "muscle protein synthesis",
+    "sarcopenia",
+    "strength training",
+    "kidney disease protein",
+    "liver protein",
+    "supplement regulation",
+    "health halo marketing",
+    "protein snacks",
+    "protein vodka",
+    "omega-3 seafood",
+    "leucine",
+    "red meat heart disease",
+    "protein per sitting",
+    "seitan",
+    "Canadian tuxedo",
+    "denim",
+    "listener mail"
+  ],
+  "entities": [
+    {
+      "name": "Justus von Liebig",
+      "type": "person"
+    },
+    {
+      "name": "Frances Moore Lappe",
+      "type": "person"
+    },
+    {
+      "name": "Diet for a Small Planet",
+      "type": "work"
+    },
+    {
+      "name": "Bing Crosby",
+      "type": "person"
+    },
+    {
+      "name": "Levi Strauss",
+      "type": "organization"
+    },
+    {
+      "name": "Hotel Vancouver",
+      "type": "place"
+    },
+    {
+      "name": "Claxies Denimworks",
+      "type": "organization"
+    },
+    {
+      "name": "Health and Human Services",
+      "type": "organization"
+    },
+    {
+      "name": "Taylor Farms",
+      "type": "organization"
+    },
+    {
+      "name": "Clean Label Project",
+      "type": "organization"
+    },
+    {
+      "name": "NSF Certified for Sport",
+      "type": "organization"
+    },
+    {
+      "name": "Bovril",
+      "type": "other"
+    },
+    {
+      "name": "Seitan",
+      "type": "other"
+    },
+    {
+      "name": "Kwashiorkor",
+      "type": "other"
+    },
+    {
+      "name": "Sarcopenia",
+      "type": "other"
+    },
+    {
+      "name": "Canadian tuxedo",
+      "type": "other"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:01",
+      "end": "00:02:10",
+      "kind": "intro",
+      "title": "Opening banter and new writer",
+      "summary": "Hosts recap their live cruise shows and welcome new writer Kate Kirshner, then introduce the protein topic that had been on the idea list for years.",
+      "topics": [
+        "live cruise shows",
+        "Kate Kirshner",
+        "episode introduction"
+      ]
+    },
+    {
+      "start": "00:02:10",
+      "end": "00:05:50",
+      "kind": "content",
+      "title": "What proteins are and what they do",
+      "summary": "Proteins make up about 42% of the body apart from water. Examples include collagen, keratin, neurotransmitter receptors and digestive enzymes. Proteins are built from genetic blueprints, fold into shapes that determine their function, and are broken down into amino acids in digestion. The hosts reference the earlier prion episode on fatal familial insomnia.",
+      "topics": [
+        "proteins in the body",
+        "collagen",
+        "keratin",
+        "protein folding",
+        "prions",
+        "fatal familial insomnia"
+      ]
+    },
+    {
+      "start": "00:05:50",
+      "end": "00:08:10",
+      "kind": "content",
+      "title": "Amino acids and essential amino acids",
+      "summary": "Proteins are long chains of amino acids. Of 20 amino acids, the body makes 11, so nine essential amino acids must come from food. Protein appears in all living things.",
+      "topics": [
+        "amino acids",
+        "essential amino acids",
+        "dietary protein sources"
+      ]
+    },
+    {
+      "start": "00:08:10",
+      "end": "00:09:20",
+      "kind": "content",
+      "title": "Protein in plant and animal foods",
+      "summary": "Seven grams of protein appear in one ounce of meat, poultry or pork, and in eight ounces of soy milk, a third cup of hummus, or an ounce of hard cheese. Plants also contain protein. The hosts note they are not nutritionists or doctors.",
+      "topics": [
+        "protein sources",
+        "plant protein",
+        "animal protein",
+        "protein content of foods"
+      ]
+    },
+    {
+      "start": "00:09:20",
+      "end": "00:11:20",
+      "kind": "content",
+      "title": "Complete versus incomplete protein myth",
+      "summary": "Animal protein is not the only complete protein. Frances Moore Lappe's 1971 book Diet for a Small Planet popularized protein complementing, which later research showed was unnecessary if calories are sufficient. Soy and quinoa are complete proteins.",
+      "topics": [
+        "complete protein",
+        "incomplete protein myth",
+        "protein complementing",
+        "Frances Moore Lappe",
+        "soy",
+        "quinoa"
+      ]
+    },
+    {
+      "start": "00:11:20",
+      "end": "00:13:45",
+      "kind": "content",
+      "title": "Seitan, mock duck and soy myths",
+      "summary": "The hosts discuss seitan as a wheat-based, high-protein plant food often used to make mock duck. They also correct the myth that soy feminizes men, saying phytoestrogens convert to estrogen too inefficiently to matter.",
+      "topics": [
+        "seitan",
+        "mock duck",
+        "soy and estrogen",
+        "phytoestrogens"
+      ]
+    },
+    {
+      "start": "00:13:45",
+      "end": "00:15:00",
+      "kind": "ad",
+      "title": "Ad break",
+      "summary": "Sponsor break between segments.",
+      "topics": [
+        "advertisement"
+      ]
+    },
+    {
+      "start": "00:15:00",
+      "end": "00:16:45",
+      "kind": "content",
+      "title": "Protein craze history and Liebig's meat extract",
+      "summary": "Justus von Liebig, a German chemist, promoted protein as a key nutrient and sold a meat extract mostly in Europe. Condensed meat products like bouillon and Bovril followed. In the 1930s, kwashiorkor, caused by malnutrition, was linked to protein gaps in Africa.",
+      "topics": [
+        "protein craze history",
+        "Justus von Liebig",
+        "meat extract",
+        "Bovril",
+        "kwashiorkor",
+        "protein malnutrition"
+      ]
+    },
+    {
+      "start": "00:16:45",
+      "end": "00:18:15",
+      "kind": "content",
+      "title": "Protein deficiency and diet fads",
+      "summary": "Protein deficiency can cause malnutrition, but Western diets typically supply plenty. The hosts note survival-show examples and an excess-lean-protein problem. They argue that low-carb, fat-free and protein crazes all miss the point of eating a varied whole-food diet.",
+      "topics": [
+        "protein deficiency",
+        "rabbit starvation",
+        "diet fads",
+        "whole foods",
+        "balanced diet"
+      ]
+    },
+    {
+      "start": "00:18:15",
+      "end": "00:21:20",
+      "kind": "content",
+      "title": "RDA for protein changed under HHS",
+      "summary": "The RDA had been about 0.8 grams per kilogram of body weight since the 1980s, roughly 55 grams a day for a 150-pound person. The HHS under RFK Jr. proposed 80 to 110 grams for that person, a large increase. Some researchers question the change, though Americans already average about one gram per kilogram.",
+      "topics": [
+        "recommended daily allowance",
+        "RDA protein",
+        "protein intake",
+        "RFK Jr.",
+        "HHS dietary guidance",
+        "grams of protein per day"
+      ]
+    },
+    {
+      "start": "00:21:20",
+      "end": "00:24:00",
+      "kind": "content",
+      "title": "Protein sales, GLP-1 and muscle loss",
+      "summary": "Companies push protein products amid a food craze, and the rise of GLP-1 drugs raises concern about muscle loss during weight loss. The hosts say protein helps build muscle only alongside strength training. Muscle protein synthesis and muscle protein degradation happen constantly.",
+      "topics": [
+        "GLP-1",
+        "weight loss muscle loss",
+        "muscle protein synthesis",
+        "muscle protein degradation",
+        "resistance training"
+      ]
+    },
+    {
+      "start": "00:24:00",
+      "end": "00:28:10",
+      "kind": "content",
+      "title": "Hosts on exercise and lifting weights",
+      "summary": "Chuck and Josh talk about disliking exercise and gym machines. Iheart Intro suggests starting with two 20-pound dumbbells at home, and says the hosts can build a habit gradually.",
+      "topics": [
+        "strength training at home",
+        "dumbbells",
+        "exercise habits"
+      ]
+    },
+    {
+      "start": "00:28:10",
+      "end": "00:28:55",
+      "kind": "ad",
+      "title": "Ad break",
+      "summary": "Sponsor break and return to show.",
+      "topics": [
+        "advertisement"
+      ]
+    },
+    {
+      "start": "00:28:55",
+      "end": "00:31:00",
+      "kind": "content",
+      "title": "Too much protein and kidney or liver disease",
+      "summary": "Excess protein is mainly harmful for people with kidney or liver disease, because breaking it down produces waste the kidneys filter and the liver distributes amino acids. Most people instead worry about getting enough protein. Too much animal protein brings fat and cholesterol.",
+      "topics": [
+        "kidney disease protein",
+        "liver disease protein",
+        "protein overconsumption",
+        "vegan B12"
+      ]
+    },
+    {
+      "start": "00:31:00",
+      "end": "00:34:00",
+      "kind": "content",
+      "title": "Protein supplements, labels and health halo marketing",
+      "summary": "Supplements are not regulated by the FDA for marketing claims. Look for NSF Certified for Sport and Clean Label Project seals. Health halo terms like natural and plant based can mislead. Examples include protein Hershey bars, protein Pop-Tarts, protein bagged salad, protein cold foam, and protein vodka. Processed protein products often contain sugar or sweeteners.",
+      "topics": [
+        "protein supplements",
+        "supplement regulation",
+        "NSF Certified for Sport",
+        "Clean Label Project",
+        "health halo marketing",
+        "protein vodka",
+        "protein snacks"
+      ]
+    },
+    {
+      "start": "00:34:00",
+      "end": "00:36:00",
+      "kind": "content",
+      "title": "Hosts' protein smoothies",
+      "summary": "Chuck adds whey protein to fruit smoothies, and Kate's smoothie includes Greek yogurt, almond milk, spinach, fruit, protein powder and matcha. Smoothies separate after about 20 minutes.",
+      "topics": [
+        "protein smoothies",
+        "whey protein",
+        "smoothie recipes"
+      ]
+    },
+    {
+      "start": "00:36:00",
+      "end": "00:38:20",
+      "kind": "content",
+      "title": "Seafood omega-3s, red meat and leucine",
+      "summary": "Seafood is the only natural source of long-chain omega-3 fatty acids. Salmon is recommended. Red meat is high in leucine, which can trigger excess macrophage signaling and plaque buildup in blood vessels. Leucine helps older adults with muscle protein synthesis and sarcopenia.",
+      "topics": [
+        "omega-3 fatty acids",
+        "seafood",
+        "salmon",
+        "leucine",
+        "red meat heart health",
+        "sarcopenia"
+      ]
+    },
+    {
+      "start": "00:38:20",
+      "end": "00:40:40",
+      "kind": "content",
+      "title": "Plant protein sources and sarcopenia recommendations",
+      "summary": "Lentils, peas, beans, nuts, seeds and whole grains offer protein with fiber, folate, potassium and magnesium. Protein needs rise with age to about 1.2 to 2 grams a day. Protein helps satiety and fullness.",
+      "topics": [
+        "plant protein sources",
+        "lentils",
+        "beans",
+        "protein and satiety",
+        "sarcopenia recommendations"
+      ]
+    },
+    {
+      "start": "00:40:40",
+      "end": "00:42:25",
+      "kind": "content",
+      "title": "How the body uses protein and the per-sitting limit",
+      "summary": "The body does not store protein like carbs and fats; excess is oxidized or converted to glucose. Older belief held that about 20 grams per sitting was the limit for muscle use. Recent research suggests the body can use around 100 grams in one sitting, though the hosts say it is a single study.",
+      "topics": [
+        "protein metabolism",
+        "protein per sitting",
+        "protein absorption",
+        "protein research"
+      ]
+    },
+    {
+      "start": "00:42:25",
+      "end": "00:42:55",
+      "kind": "outro",
+      "title": "Wrap-up",
+      "summary": "Hosts thank Kate and joke about learning protein through grocery shopping.",
+      "topics": [
+        "episode wrap-up"
+      ]
+    },
+    {
+      "start": "00:42:55",
+      "end": "00:45:30",
+      "kind": "listener_mail",
+      "title": "Listener mail: Canadian tuxedo and denim",
+      "summary": "A listener letter confirms the Canadian tuxedo story: Bing Crosby was turned away from the Hotel Vancouver, and Levi Strauss made him a denim tuxedo with a red tab rosette and a notice to hotel men. The letter comes from David Claxton of Claxies Denimworks in Cheltenham, England, who offers denim alteration and restoration services.",
+      "topics": [
+        "Canadian tuxedo",
+        "Bing Crosby",
+        "Levi Strauss",
+        "denim",
+        "listener mail",
+        "denim restoration"
+      ]
+    },
+    {
+      "start": "00:45:30",
+      "end": "00:45:40",
+      "kind": "outro",
+      "title": "Sign-off",
+      "summary": "Standard closing credits.",
+      "topics": [
+        "sign-off"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 18752,
+    "output_tokens": 4736
+  }
+}

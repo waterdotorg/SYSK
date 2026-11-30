@@ -1,0 +1,660 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-11-26_SYSK_Live_in_Akron_Ohio_64min.txt",
+  "title": "SYSK Live in Akron, Ohio",
+  "date": "2026-11-26",
+  "duration": "64 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/sysk-live-in-akron-ohio",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/dcefe2c3-8806-40a1-a029-b50401665ac2/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/dcefe2c3-8806-40a1-a029-b50401665ac2/transcript?format=TextWithTimestamps&t=1794865784",
+  "summary": "Live recording of Stuff You Should Know at the Goodyear Theater in Akron, Ohio, covering the Cola Wars between Coca-Cola and Pepsi-Cola. Topics include the origins of Coke (John Pemberton, cocaine and wine, Willis Venable's soda-water story) and Pepsi (Caleb Bradham, Brad's Drink, sugar futures collapse), Charles C. Guth's purchase of Pepsi, the companies' World War II bottling presence, Pepsi's Soviet Union deal with Stolichnaya vodka and the Pepsi Navy, marketing history (Hilltop ad, Pepsi Generation, Michael Jackson and celebrity endorsements, Christmas and Santa, Pepsi Challenge), the New Coke debacle, promotional missteps (Pepsi Name Game, Coke Magic Can, Pepsi Stuff and Harrier jet lawsuit), and the current market share standings. Includes live-audience banter and ad breaks.",
+  "episode_kind": "full_episode",
+  "rerun_of": null,
+  "topics": [
+    "Cola Wars",
+    "Coca-Cola",
+    "Pepsi-Cola",
+    "Coke vs Pepsi rivalry",
+    "John Pemberton",
+    "Caleb Bradham",
+    "Brad's Drink",
+    "Charles C. Guth",
+    "Pepsi Soviet Union deal",
+    "Pepsi Navy",
+    "Stolichnaya vodka barter",
+    "Hilltop commercial",
+    "Live for Now ad",
+    "Kendall Jenner Pepsi ad",
+    "Pepsi Challenge",
+    "New Coke",
+    "Pepsi Paradox",
+    "Coke Magic Can",
+    "Pepsi Stuff",
+    "Harrier jet lawsuit",
+    "Pepsi Name Game",
+    "celebrity endorsements soda",
+    "Santa Claus Coca-Cola",
+    "soda market share",
+    "throat share",
+    "Live in Akron"
+  ],
+  "entities": [
+    {
+      "name": "Coca-Cola",
+      "type": "organization"
+    },
+    {
+      "name": "Pepsi-Cola",
+      "type": "organization"
+    },
+    {
+      "name": "PepsiCo",
+      "type": "organization"
+    },
+    {
+      "name": "John Pemberton",
+      "type": "person"
+    },
+    {
+      "name": "Caleb Bradham",
+      "type": "person"
+    },
+    {
+      "name": "Charles C. Guth",
+      "type": "person"
+    },
+    {
+      "name": "Willis Venable",
+      "type": "person"
+    },
+    {
+      "name": "Richard Nixon",
+      "type": "person"
+    },
+    {
+      "name": "Neville Isdell",
+      "type": "person"
+    },
+    {
+      "name": "Ken Harris",
+      "type": "person"
+    },
+    {
+      "name": "Haddon Sundblom",
+      "type": "person"
+    },
+    {
+      "name": "Michael Jackson",
+      "type": "person"
+    },
+    {
+      "name": "Kendall Jenner",
+      "type": "person"
+    },
+    {
+      "name": "Richard Volk",
+      "type": "person"
+    },
+    {
+      "name": "John Leonard",
+      "type": "person"
+    },
+    {
+      "name": "Zachary Gendron",
+      "type": "person"
+    },
+    {
+      "name": "Susan Shirley",
+      "type": "person"
+    },
+    {
+      "name": "Goodyear Theater",
+      "type": "place"
+    },
+    {
+      "name": "Akron, Ohio",
+      "type": "place"
+    },
+    {
+      "name": "New Bern, North Carolina",
+      "type": "place"
+    },
+    {
+      "name": "Soviet Union",
+      "type": "place"
+    },
+    {
+      "name": "Hilltop commercial",
+      "type": "work"
+    },
+    {
+      "name": "New Coke",
+      "type": "other"
+    },
+    {
+      "name": "Pepsi Challenge",
+      "type": "event"
+    },
+    {
+      "name": "Coke Magic Can",
+      "type": "event"
+    },
+    {
+      "name": "Pepsi Name Game",
+      "type": "event"
+    },
+    {
+      "name": "Pepsi Stuff",
+      "type": "event"
+    },
+    {
+      "name": "Live for Now ad",
+      "type": "work"
+    },
+    {
+      "name": "Pepsi Navy",
+      "type": "event"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:00",
+      "end": "00:00:56",
+      "kind": "intro",
+      "title": "Opening and welcome to Akron",
+      "summary": "Hosts welcome the live Goodyear Theater audience in Akron, Ohio, and note the presence of kids and occasional swearing.",
+      "topics": [
+        "live show",
+        "Akron Ohio"
+      ]
+    },
+    {
+      "start": "00:00:56",
+      "end": "00:02:01",
+      "kind": "intro",
+      "title": "Introducing the Cola Wars and a Pepsi ad apology",
+      "summary": "Josh introduces the Cola Wars topic; banter about a Pepsi commercial the audience disliked and whether the show is an ad.",
+      "topics": [
+        "Cola Wars",
+        "Pepsi commercial"
+      ]
+    },
+    {
+      "start": "00:02:01",
+      "end": "00:04:11",
+      "kind": "content",
+      "title": "Stakes: money and throat share",
+      "summary": "The hosts describe the 'throat share' concept as a zero-sum game in the soda industry and the billions at stake. They recount a 2007 Indiana fight between a Pepsi driver and a Coke driver, and a Pepsi executive saying employees name Coke as the enemy.",
+      "topics": [
+        "throat share",
+        "soda industry money",
+        "Cola Wars rivalry",
+        "Pepsi driver fight"
+      ]
+    },
+    {
+      "start": "00:04:11",
+      "end": "00:05:31",
+      "kind": "content",
+      "title": "Off-topic banter",
+      "summary": "Josh and the hosts trade anecdotes about ninja play and Tommy Roper, with light joking about cursing.",
+      "topics": [
+        "banter",
+        "ninja anecdote"
+      ]
+    },
+    {
+      "start": "00:05:31",
+      "end": "00:06:16",
+      "kind": "content",
+      "title": "Neville Isdell and Coke's leadership",
+      "summary": "A former Coke Philippines VP, Neville Isdell, held rallies smashing Pepsi bottles and later became head of Coke.",
+      "topics": [
+        "Neville Isdell",
+        "Coca-Cola leadership",
+        "Pepsi bottle smashing"
+      ]
+    },
+    {
+      "start": "00:06:16",
+      "end": "00:07:29",
+      "kind": "content",
+      "title": "Coke origin: John Pemberton",
+      "summary": "Pemberton invented Coke in Atlanta in 1886 as an alternative to morphine addiction, with cocaine leaf extract and wine. Atlanta prohibition forced removal of the wine.",
+      "topics": [
+        "John Pemberton",
+        "Coca-Cola origin",
+        "Atlanta prohibition",
+        "cocaine in early Coke"
+      ]
+    },
+    {
+      "start": "00:07:29",
+      "end": "00:08:23",
+      "kind": "content",
+      "title": "Kola nut and Coke's early sales",
+      "summary": "Pemberton replaced wine with kola nut extract for caffeine; Coke sold initially wholesale in whiskey barrels and pint bottles.",
+      "topics": [
+        "kola nut",
+        "Coca-Cola early sales",
+        "caffeine"
+      ]
+    },
+    {
+      "start": "00:08:23",
+      "end": "00:09:43",
+      "kind": "content",
+      "title": "Willis Venable and carbonated Coke",
+      "summary": "A soda jerk named Willis Venable mixed the drink with soda water instead of still water for a hungover customer, which made Coke take off.",
+      "topics": [
+        "Willis Venable",
+        "soda water",
+        "Coca-Cola origin story"
+      ]
+    },
+    {
+      "start": "00:09:43",
+      "end": "00:11:13",
+      "kind": "content",
+      "title": "Pepsi origin: Caleb Bradham",
+      "summary": "Pepsi was invented in New Bern, North Carolina in 1893 by pharmacist Caleb Bradham as Brad's Drink, renamed Pepsi. Bradham's sugar futures bet during World War I went bad.",
+      "topics": [
+        "Caleb Bradham",
+        "Pepsi origin",
+        "Brad's Drink",
+        "sugar futures"
+      ]
+    },
+    {
+      "start": "00:11:13",
+      "end": "00:11:59",
+      "kind": "content",
+      "title": "Charles C. Guth buys Pepsi",
+      "summary": "After bankruptcy and changes of ownership, Charles C. Guth, who owned a candy store chain, bought Pepsi after Coke refused his volume discount; he built it into a rival in the early 1930s.",
+      "topics": [
+        "Charles C. Guth",
+        "Pepsi ownership",
+        "Coke rivalry origins"
+      ]
+    },
+    {
+      "start": "00:11:59",
+      "end": "00:12:21",
+      "kind": "content",
+      "title": "World War II bottling plants",
+      "summary": "Coke and Pepsi followed the Allies and set up bottling plants near fronts during WWII, taking the Cola Wars global afterward.",
+      "topics": [
+        "World War II Coke",
+        "bottling plants",
+        "global Cola Wars"
+      ]
+    },
+    {
+      "start": "00:12:21",
+      "end": "00:13:23",
+      "kind": "content",
+      "title": "Pepsi enters the Soviet Union",
+      "summary": "Pepsi secured a deal with the USSR around 1973, with Richard Nixon's help, giving it exclusive distribution rights for about 15 years.",
+      "topics": [
+        "Pepsi Soviet Union",
+        "Richard Nixon Pepsi",
+        "1973 Soviet deal"
+      ]
+    },
+    {
+      "start": "00:13:23",
+      "end": "00:15:42",
+      "kind": "content",
+      "title": "Soviet vending machines and competitors",
+      "summary": "Pepsi outsold Russian sodas such as pear and tarragon soda. The hosts describe Soviet public vending machines that shared a single glass, a detail they call gross.",
+      "topics": [
+        "Soviet vending machines",
+        "Russian soft drinks",
+        "Pepsi in Russia"
+      ]
+    },
+    {
+      "start": "00:15:42",
+      "end": "00:16:44",
+      "kind": "content",
+      "title": "Vodka barter deal",
+      "summary": "Because the ruble was not convertible, Pepsi was paid partly in Stolichnaya vodka, which it brought to the US, helping popularize vodka.",
+      "topics": [
+        "Stolichnaya vodka",
+        "barter trade",
+        "vodka in America"
+      ]
+    },
+    {
+      "start": "00:16:44",
+      "end": "00:18:03",
+      "kind": "content",
+      "title": "The Pepsi Navy",
+      "summary": "The expanded Soviet deal in 1989 included a fleet of submarines and warships given to Pepsi as payment, dubbed the Pepsi Navy; the ships were later sold for scrap.",
+      "topics": [
+        "Pepsi Navy",
+        "Soviet submarines",
+        "1989 Pepsi deal"
+      ]
+    },
+    {
+      "start": "00:18:03",
+      "end": "00:19:05",
+      "kind": "content",
+      "title": "Soviet Union dissolves; Pepsi's deal fizzles",
+      "summary": "The USSR dissolved around 1991, and Pepsi's Soviet deal fizzled while Coke outsold Pepsi.",
+      "topics": [
+        "USSR dissolution",
+        "Pepsi Soviet deal ends"
+      ]
+    },
+    {
+      "start": "00:19:05",
+      "end": "00:19:44",
+      "kind": "ad",
+      "title": "Ad break",
+      "summary": "Ad break before the marketing section.",
+      "topics": [
+        "ad break"
+      ]
+    },
+    {
+      "start": "00:19:44",
+      "end": "00:20:46",
+      "kind": "content",
+      "title": "Marketing section introduction",
+      "summary": "Hosts introduce the marketing segment on how Coke and Pepsi inserted themselves into culture through advertising and celebrity endorsements.",
+      "topics": [
+        "soda marketing",
+        "cultural tapestry"
+      ]
+    },
+    {
+      "start": "00:20:46",
+      "end": "00:24:05",
+      "kind": "content",
+      "title": "Hilltop commercial and 'I'd Like to Buy the World a Coke'",
+      "summary": "The 1971 Coke Hilltop commercial, its jingle based on Susan Shirley's True Love and Apple Pie, and the New Seekers' hit version of the song.",
+      "topics": [
+        "Hilltop commercial",
+        "Susan Shirley",
+        "I'd Like to Buy the World a Coke",
+        "1971 Coke ad"
+      ]
+    },
+    {
+      "start": "00:24:05",
+      "end": "00:28:09",
+      "kind": "content",
+      "title": "Pepsi's Live for Now ad with Kendall Jenner",
+      "summary": "Pepsi's 2017 ad featuring Kendall Jenner and a protest scene drew backlash; Pepsi pulled it within 48 hours and apologized.",
+      "topics": [
+        "Pepsi Live for Now ad",
+        "Kendall Jenner ad controversy",
+        "Pepsi apology"
+      ]
+    },
+    {
+      "start": "00:28:09",
+      "end": "00:29:20",
+      "kind": "content",
+      "title": "Pepsi Generation and youth marketing",
+      "summary": "Pepsi targeted youth starting in the early 1960s with its Pepsi Generation campaign, which popularized the boomer label before 'baby boomers' took hold.",
+      "topics": [
+        "Pepsi Generation",
+        "youth marketing",
+        "baby boomers"
+      ]
+    },
+    {
+      "start": "00:29:20",
+      "end": "00:30:08",
+      "kind": "content",
+      "title": "Off-topic banter",
+      "summary": "Brief banter about brushing teeth and the audience.",
+      "topics": [
+        "banter"
+      ]
+    },
+    {
+      "start": "00:30:08",
+      "end": "00:31:20",
+      "kind": "content",
+      "title": "Coke's product placement: It's a Wonderful Life and The Gods Must Be Crazy",
+      "summary": "Coke's early product placement in It's a Wonderful Life and the plot of The Gods Must Be Crazy centered on a Coke bottle.",
+      "topics": [
+        "product placement",
+        "It's a Wonderful Life Coke",
+        "The Gods Must Be Crazy"
+      ]
+    },
+    {
+      "start": "00:31:20",
+      "end": "00:33:13",
+      "kind": "content",
+      "title": "Pepsi in Back to the Future",
+      "summary": "Pepsi appeared in Back to the Future with the 'if you want a Pepsi, pal, you gotta pay for it' line; Eric Stoltz's original Marty McFly casting is mentioned.",
+      "topics": [
+        "Back to the Future Pepsi",
+        "Eric Stoltz",
+        "product placement"
+      ]
+    },
+    {
+      "start": "00:33:13",
+      "end": "00:33:44",
+      "kind": "content",
+      "title": "Pepsi Perfect in Back to the Future Part II",
+      "summary": "The fictional Pepsi Perfect from Back to the Future Part II was briefly released in 2015 in a small run.",
+      "topics": [
+        "Pepsi Perfect",
+        "Back to the Future Part II"
+      ]
+    },
+    {
+      "start": "00:33:44",
+      "end": "00:35:39",
+      "kind": "content",
+      "title": "Celebrity endorsements: Michael Jackson, Cindy Crawford, Britney Spears",
+      "summary": "Pepsi hired Michael Jackson for a record $5 million deal and Coke countered with Julio Iglesias; Pepsi and Coke each signed various celebrities over the decades.",
+      "topics": [
+        "celebrity endorsements",
+        "Michael Jackson Pepsi",
+        "Julio Iglesias Coke",
+        "Cindy Crawford Pepsi",
+        "Paula Abdul Coke"
+      ]
+    },
+    {
+      "start": "00:35:39",
+      "end": "00:37:01",
+      "kind": "content",
+      "title": "Coke, Christmas, and Santa Claus",
+      "summary": "Coke's Haddon Sundblom illustrations helped shape the modern Santa Claus; the hosts say Coke helped commercialize Christmas.",
+      "topics": [
+        "Coca-Cola Christmas",
+        "Haddon Sundblom Santa",
+        "Santa Claus Coke"
+      ]
+    },
+    {
+      "start": "00:37:01",
+      "end": "00:38:47",
+      "kind": "content",
+      "title": "Pepsi as kitchen cola and the Pepsi Paradox",
+      "summary": "Pepsi's reputation as a 'kitchen cola' and the Pepsi Paradox, where blind taste tests favor Pepsi though people say they prefer Coke; hosts note disputed studies.",
+      "topics": [
+        "kitchen cola",
+        "Pepsi Paradox",
+        "blind taste test"
+      ]
+    },
+    {
+      "start": "00:38:47",
+      "end": "00:40:48",
+      "kind": "content",
+      "title": "The Pepsi Challenge",
+      "summary": "Pepsi's 1970s mall taste test campaign, with cameras and staged reveals, which helped Pepsi overtake Coke in the early 1980s.",
+      "topics": [
+        "Pepsi Challenge",
+        "1970s taste test",
+        "Pepsi overtakes Coke"
+      ]
+    },
+    {
+      "start": "00:40:48",
+      "end": "00:41:50",
+      "kind": "content",
+      "title": "Pepsi's Have a Pepsi Day",
+      "summary": "Pepsi ran the Have a Pepsi Day campaign at the end of the 1970s.",
+      "topics": [
+        "Have a Pepsi Day"
+      ]
+    },
+    {
+      "start": "00:41:50",
+      "end": "00:42:18",
+      "kind": "ad",
+      "title": "Ad break",
+      "summary": "Second ad break before the New Coke section.",
+      "topics": [
+        "ad break"
+      ]
+    },
+    {
+      "start": "00:42:18",
+      "end": "00:43:18",
+      "kind": "content",
+      "title": "Coke's defensive response to the Pepsi Challenge",
+      "summary": "Coke issued defensive press releases after the Pepsi Challenge, claiming letter labels and sweetness explained the results.",
+      "topics": [
+        "Coke response Pepsi Challenge",
+        "press releases"
+      ]
+    },
+    {
+      "start": "00:43:18",
+      "end": "00:45:35",
+      "kind": "content",
+      "title": "New Coke launch in 1985",
+      "summary": "Coke replaced its original formula with a sweeter New Coke in 1985 under the code name Project Kansas; the new formula was called Coca-Cola, and the original later returned.",
+      "topics": [
+        "New Coke",
+        "1985 Coca-Cola formula change",
+        "Project Kansas"
+      ]
+    },
+    {
+      "start": "00:45:35",
+      "end": "00:47:49",
+      "kind": "content",
+      "title": "New Coke backlash and return of original",
+      "summary": "Backlash included stockpiling, pouring out new Coke, and protests by the Society for the Preservation of the Real Thing and the Old Cola Drinkers of America; Coke brought back the original as Coca-Cola Classic after 79 days.",
+      "topics": [
+        "New Coke backlash",
+        "Coca-Cola Classic return",
+        "Old Cola Drinkers of America"
+      ]
+    },
+    {
+      "start": "00:47:49",
+      "end": "00:49:15",
+      "kind": "content",
+      "title": "Coke Classic sales and high fructose corn syrup theory",
+      "summary": "After the return, Coke regained the top spot; the hosts discuss a conspiracy theory about the switch to high fructose corn syrup.",
+      "topics": [
+        "Coke Classic sales",
+        "high fructose corn syrup",
+        "New Coke conspiracy theory"
+      ]
+    },
+    {
+      "start": "00:49:15",
+      "end": "00:50:31",
+      "kind": "content",
+      "title": "Pepsi Name Game",
+      "summary": "In 1983 Pepsi's Name Game contest gave money for spelled-out last names; Richard Volk of Pittsburgh spelled VLK without vowels and collected a large amount of bottle caps.",
+      "topics": [
+        "Pepsi Name Game",
+        "Richard Volk",
+        "promotion loophole"
+      ]
+    },
+    {
+      "start": "00:50:31",
+      "end": "00:52:19",
+      "kind": "content",
+      "title": "Coke Magic Can",
+      "summary": "Coke's 1990 Magic Can campaign shot currency out of the can but made some cans smell bad; an 11-year-old, Zachary Gendron, drank one, and Coke pulled it after a month, costing $100 million.",
+      "topics": [
+        "Coke Magic Can",
+        "Zachary Gendron",
+        "1990 Coke promotion"
+      ]
+    },
+    {
+      "start": "00:52:19",
+      "end": "00:55:37",
+      "kind": "content",
+      "title": "Pepsi Stuff and the Harrier jet lawsuit",
+      "summary": "Pepsi Stuff points promotion; a Seattle climber, John Leonard, tried to redeem 7 million points for a Harrier jet and sued when Pepsi refused; the judge dismissed the case.",
+      "topics": [
+        "Pepsi Stuff",
+        "Harrier jet",
+        "John Leonard lawsuit",
+        "promotion lawsuit"
+      ]
+    },
+    {
+      "start": "00:55:37",
+      "end": "00:56:06",
+      "kind": "content",
+      "title": "Coke's Magic Can outcome and transition",
+      "summary": "Brief wrap up of the Magic Can coupons and the hosts' comments.",
+      "topics": [
+        "Coke Magic Can aftermath"
+      ]
+    },
+    {
+      "start": "00:56:06",
+      "end": "01:01:00",
+      "kind": "content",
+      "title": "Who is winning the Cola Wars today",
+      "summary": "Pepsi's Undercover Cups campaign; market share line graph showing Coke ahead and Pepsi fighting Dr Pepper and Sprite for second place over recent years; PepsiCo revenue mention.",
+      "topics": [
+        "Cola Wars current state",
+        "market share",
+        "Dr Pepper",
+        "Sprite",
+        "Undercover Cups"
+      ]
+    },
+    {
+      "start": "01:01:00",
+      "end": "01:03:40",
+      "kind": "content",
+      "title": "Market share standings and closing",
+      "summary": "Pepsi's slide to third and fourth place is discussed; the hosts conclude Coke is winning and Pepsi will not go away.",
+      "topics": [
+        "soda rankings",
+        "PepsiCo revenue",
+        "Cola Wars conclusion"
+      ]
+    },
+    {
+      "start": "01:03:40",
+      "end": "01:04:00",
+      "kind": "outro",
+      "title": "Sign-off",
+      "summary": "Closing remarks and the standard show credits.",
+      "topics": [
+        "outro"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 25781,
+    "output_tokens": 7236
+  }
+}
