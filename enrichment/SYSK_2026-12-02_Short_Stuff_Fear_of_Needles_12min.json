@@ -1,0 +1,125 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-12-02_Short_Stuff_Fear_of_Needles_12min.txt",
+  "title": "Short Stuff: Fear of Needles",
+  "date": "2026-12-02",
+  "duration": "12 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-fear-of-needles",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/transcript?format=TextWithTimestamps&t=1794249612",
+  "summary": "Short Stuff episode on trypanophobia (fear of needles). Josh and Chuck open with personal anecdotes about needles and Chuck's daughter's vaccine visit, where distraction (cat videos) helped. They cover the scope of the phobia (roughly 25 percent of US adults, per the article cited), its Greek roots, physical symptoms, and how avoiding doctors and vaccines is a risk. Causes are discussed, including the scariness of puncturing skin, possible hereditary influence from parents, and a study linking vaccine anxiety to inoculations given at ages four to six. Coping strategies include distraction, dimming lights, letting kids look away or watch a trusted adult, and using gentler words like \"poke\" instead of \"shot.\" The hosts close with exposure therapy as the gold standard and the NHS \"fear ladder\" method, and advise telling the person giving the shot about the phobia.",
+  "episode_kind": "short_stuff",
+  "rerun_of": null,
+  "topics": [
+    "trypanophobia",
+    "fear of needles",
+    "needle phobia",
+    "vaccine anxiety",
+    "fear of injections",
+    "exposure therapy",
+    "fear ladder",
+    "NHS self-help for phobias",
+    "avoiding doctors due to needle fear",
+    "flu vaccine skipping",
+    "children vaccines and distraction",
+    "coping with phobias",
+    "blood draws",
+    "phobia causes",
+    "Greek roots of phobia words"
+  ],
+  "entities": [
+    {
+      "name": "trypanophobia",
+      "type": "other"
+    },
+    {
+      "name": "fear ladder",
+      "type": "other"
+    },
+    {
+      "name": "exposure therapy",
+      "type": "other"
+    },
+    {
+      "name": "NHS",
+      "type": "organization"
+    },
+    {
+      "name": "trepanation",
+      "type": "event"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:01",
+      "end": "00:04:40",
+      "kind": "intro",
+      "title": "Intro and overview of trypanophobia",
+      "summary": "Hosts open with banter about needles and Chuck's daughter's vaccine visit, where cat videos helped distract her. They define trypanophobia, its Greek root, the estimated prevalence among US adults, physical symptoms, and how avoiding doctors and vaccines is a risk.",
+      "topics": [
+        "trypanophobia",
+        "fear of needles",
+        "phobia definition",
+        "avoiding doctors due to needle fear",
+        "flu vaccine skipping"
+      ]
+    },
+    {
+      "start": "00:04:40",
+      "end": "00:06:49",
+      "kind": "content",
+      "title": "Causes of needle phobia",
+      "summary": "Causes discussed include the inherent scariness of puncturing skin, possible hereditary or learned fear from parents, and a study finding vaccine anxiety linked to inoculations given at ages four to six.",
+      "topics": [
+        "phobia causes",
+        "needle phobia",
+        "vaccine anxiety",
+        "children vaccines"
+      ]
+    },
+    {
+      "start": "00:06:49",
+      "end": "00:08:30",
+      "kind": "content",
+      "title": "Coping strategies for kids and patients",
+      "summary": "Strategies include dimming lights, having kids look away (versus Chuck's preference to watch), letting kids watch a trusted adult get a shot, relaxation, and calling a shot a poke or pinch.",
+      "topics": [
+        "distraction during shots",
+        "children vaccines",
+        "coping with needle fear",
+        "reframing injections"
+      ]
+    },
+    {
+      "start": "00:08:30",
+      "end": "00:11:12",
+      "kind": "content",
+      "title": "Exposure therapy and the NHS fear ladder",
+      "summary": "Exposure therapy is described as the gold standard for phobias. The NHS fear ladder method is explained: rank needle-related fears from 1 to 10 and work up rung by rung, ending with an actual injection.",
+      "topics": [
+        "exposure therapy",
+        "fear ladder",
+        "NHS self-help for phobias",
+        "gradual desensitization",
+        "phobia treatment"
+      ]
+    },
+    {
+      "start": "00:11:12",
+      "end": "00:12:00",
+      "kind": "outro",
+      "title": "Closing advice and sign-off",
+      "summary": "Hosts advise treating people with trypanophobia as having a genuine phobia and telling the person giving a shot about the fear. They close with the standard Short Stuff sign-off and iHeartRadio credit.",
+      "topics": [
+        "supporting people with phobias",
+        "trypanophobia",
+        "sign-off"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 6133,
+    "output_tokens": 1514
+  }
+}
