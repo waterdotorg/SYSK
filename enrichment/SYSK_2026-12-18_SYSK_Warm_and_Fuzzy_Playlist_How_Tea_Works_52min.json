@@ -1,0 +1,420 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-12-18_SYSK_Warm_and_Fuzzy_Playlist_How_Tea_Works_52min.txt",
+  "title": "SYSK Warm and Fuzzy Playlist: How Tea Works",
+  "date": "2026-12-18",
+  "duration": "52 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-how-tea-works",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/8cf11af0-df74-4ebe-8924-b51a010abe6f/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8cf11af0-df74-4ebe-8924-b51a010abe6f/transcript?format=TextWithTimestamps&t=1796747141",
+  "summary": "The first edition of the \"Warm and Fuzzy\" playlist, a rerun-style compilation, covers how tea works. Josh and Chuck open by debating what counts as tea (only Camellia sinensis; herbal infusions are tisanes), then cover legendary origins under Emperor Shennong, the spread of tea through the Tang Dynasty, Japan's tea ceremony, Portuguese and Dutch trade, Catherine of Braganza, the East India Company and Assam tea, tea clippers, the British tea tax and smuggling, and iced tea at the 1904 St. Louis World's Fair. They explain how the leaves are picked and processed (withering, rolling, oxidation, drying) for black, green, oolong, and white tea, then discuss matcha, steeping temperatures and times, caffeine content, antioxidants and the free radical theory of aging, and health claims. The episode closes with listener mail about left-handedness.",
+  "episode_kind": "rerun",
+  "rerun_of": null,
+  "topics": [
+    "tea",
+    "how tea is made",
+    "tea processing",
+    "oxidation",
+    "black tea",
+    "green tea",
+    "oolong tea",
+    "white tea",
+    "yellow tea",
+    "matcha",
+    "koicha",
+    "Camellia sinensis",
+    "tea history",
+    "Emperor Shennong",
+    "Tang Dynasty tea",
+    "Japanese tea ceremony",
+    "Portuguese and Dutch tea trade",
+    "Catherine of Braganza",
+    "East India Company",
+    "Assam tea",
+    "tea clippers",
+    "Boston Tea Party",
+    "British tea tax",
+    "tea smuggling",
+    "iced tea",
+    "1904 St. Louis World's Fair",
+    "steeping temperature",
+    "caffeine in tea",
+    "antioxidants",
+    "free radical theory of aging",
+    "L-theanine",
+    "herbal tea tisane",
+    "left-handedness listener mail"
+  ],
+  "entities": [
+    {
+      "name": "Camellia sinensis",
+      "type": "other"
+    },
+    {
+      "name": "Emperor Shennong",
+      "type": "person"
+    },
+    {
+      "name": "Tang Dynasty",
+      "type": "event"
+    },
+    {
+      "name": "Catherine of Braganza",
+      "type": "person"
+    },
+    {
+      "name": "East India Company",
+      "type": "organization"
+    },
+    {
+      "name": "Assam tea",
+      "type": "other"
+    },
+    {
+      "name": "Darjeeling tea",
+      "type": "other"
+    },
+    {
+      "name": "Boston Tea Party",
+      "type": "event"
+    },
+    {
+      "name": "St. Louis World's Fair",
+      "type": "event"
+    },
+    {
+      "name": "Richard Blechenden",
+      "type": "person"
+    },
+    {
+      "name": "Lawson's",
+      "type": "organization"
+    },
+    {
+      "name": "Snapple",
+      "type": "organization"
+    },
+    {
+      "name": "Celestial Seasonings",
+      "type": "organization"
+    },
+    {
+      "name": "John Fuller",
+      "type": "person"
+    },
+    {
+      "name": "Umi Sushi",
+      "type": "organization"
+    },
+    {
+      "name": "USDA",
+      "type": "organization"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:01",
+      "end": "00:00:18",
+      "kind": "intro",
+      "title": "Playlist opener",
+      "summary": "The first Warm and Fuzzy playlist edition is introduced as an episode about how tea works.",
+      "topics": [
+        "warm and fuzzy playlist"
+      ]
+    },
+    {
+      "start": "00:00:18",
+      "end": "00:02:30",
+      "kind": "intro",
+      "title": "Opening banter and tea preferences",
+      "summary": "Hosts banter about their favorite teas, confusing oolong with wu long, and steep versus seep.",
+      "topics": [
+        "tea preferences",
+        "oolong"
+      ]
+    },
+    {
+      "start": "00:02:30",
+      "end": "00:04:40",
+      "kind": "content",
+      "title": "What counts as tea",
+      "summary": "Hosts establish that black, green, oolong, and white teas all come from the same plant, Camellia sinensis, and that herbal infusions like Tension Tamer are not true tea but steeped dried herbs.",
+      "topics": [
+        "Camellia sinensis",
+        "herbal tea vs true tea",
+        "tisane"
+      ]
+    },
+    {
+      "start": "00:04:40",
+      "end": "00:06:30",
+      "kind": "content",
+      "title": "Legend of Emperor Shennong",
+      "summary": "The legendary origin of tea involves Chinese Emperor Shennong, who reportedly had leaves blow into boiled water; the hosts note the story is unverified.",
+      "topics": [
+        "tea origin legend",
+        "Emperor Shennong",
+        "boiled water sanitation"
+      ]
+    },
+    {
+      "start": "00:06:30",
+      "end": "00:09:20",
+      "kind": "content",
+      "title": "Tea in China, Tang Dynasty, and Japan",
+      "summary": "Tea's early use as a religious offering and limited royal good, its promotion during the Tang Dynasty, and its spread to Japan by priests who also brought Buddhism, leading to the Japanese tea ceremony.",
+      "topics": [
+        "Tang Dynasty tea",
+        "Japanese tea ceremony",
+        "Buddhism and tea",
+        "Ichigo ichie"
+      ]
+    },
+    {
+      "start": "00:09:20",
+      "end": "00:11:01",
+      "kind": "content",
+      "title": "Tea arrives in Europe",
+      "summary": "Portuguese and Dutch traders in the East Indies helped bring tea to Europe, and Catherine of Braganza's tea drinking popularized it in Britain.",
+      "topics": [
+        "Portuguese and Dutch tea trade",
+        "Catherine of Braganza",
+        "tea in Britain"
+      ]
+    },
+    {
+      "start": "00:11:01",
+      "end": "00:13:40",
+      "kind": "content",
+      "title": "East India Company, Assam tea, and tea clippers",
+      "summary": "After the East India Company's China trade monopoly ended in 1834, the company began growing tea in India, with the first Assam tea auction in Britain in 1839. The end of the monopoly also led to the tea clipper races.",
+      "topics": [
+        "East India Company monopoly",
+        "Assam tea",
+        "tea clippers",
+        "Suez Canal"
+      ]
+    },
+    {
+      "start": "00:13:40",
+      "end": "00:15:25",
+      "kind": "content",
+      "title": "British tea tax and smuggling",
+      "summary": "Britain kept taxing tea for decades after the Boston Tea Party, with heavy smuggling, until the tea tax was ended in 1964. Average British consumption in the late 19th century is mentioned.",
+      "topics": [
+        "Boston Tea Party",
+        "British tea tax",
+        "tea smuggling",
+        "1964 tea tax repeal"
+      ]
+    },
+    {
+      "start": "00:15:25",
+      "end": "00:16:00",
+      "kind": "content",
+      "title": "Transition to tea processing",
+      "summary": "Hosts transition to how tea is made and recap the four main types of tea.",
+      "topics": [
+        "tea types"
+      ]
+    },
+    {
+      "start": "00:16:00",
+      "end": "00:19:00",
+      "kind": "content",
+      "title": "Hand harvesting and oxidation",
+      "summary": "Tea is almost entirely hand harvested, picking the top two leaves and bud from the plant over the first and second flushes. After picking, leaves oxidize, which is explained as a chemical process similar to browning an apple or a dead leaf withering.",
+      "topics": [
+        "hand harvesting tea",
+        "first flush",
+        "second flush",
+        "oxidation"
+      ]
+    },
+    {
+      "start": "00:19:00",
+      "end": "00:20:20",
+      "kind": "content",
+      "title": "Black tea production",
+      "summary": "Black tea, about 75% of world production, is made with a five-step process of withering, rolling, oxidation, drying, and sorting. Orthodox (hand) and CTC (cut, tear, curl, machine) methods are compared.",
+      "topics": [
+        "black tea",
+        "orthodox method",
+        "CTC method",
+        "tea processing steps"
+      ]
+    },
+    {
+      "start": "00:20:20",
+      "end": "00:24:05",
+      "kind": "content",
+      "title": "Green tea and steaming",
+      "summary": "Green tea follows a similar process with less oxidation, achieved by steaming, which keeps the leaves green. Yellow tea is mentioned as a result of steaming going awry.",
+      "topics": [
+        "green tea processing",
+        "steaming",
+        "yellow tea"
+      ]
+    },
+    {
+      "start": "00:24:05",
+      "end": "00:24:30",
+      "kind": "content",
+      "title": "Brief digression on Chef",
+      "summary": "A short tangent about the movie Chef and its dated social media content.",
+      "topics": [
+        "movie tangent"
+      ]
+    },
+    {
+      "start": "00:24:30",
+      "end": "00:27:20",
+      "kind": "content",
+      "title": "Oolong and white tea",
+      "summary": "Oolong is partially oxidized and partially steamed, and white tea is picked only two days a year before buds open; it was once reserved for Chinese nobility.",
+      "topics": [
+        "oolong processing",
+        "white tea",
+        "Lawson's convenience stores"
+      ]
+    },
+    {
+      "start": "00:27:20",
+      "end": "00:27:50",
+      "kind": "content",
+      "title": "Herbal teas and chai",
+      "summary": "Chai is considered tea because it contains black tea; chamomile and rooibos are dried herbs rather than tea.",
+      "topics": [
+        "chai",
+        "chamomile",
+        "rooibos",
+        "herbal tea"
+      ]
+    },
+    {
+      "start": "00:27:50",
+      "end": "00:31:00",
+      "kind": "content",
+      "title": "Matcha",
+      "summary": "Matcha is finely ground shade-grown green tea whisked into hot water, with higher chlorophyll and L-theanine due to shading 20 days before harvest; koicha and usucha forms are described.",
+      "topics": [
+        "matcha",
+        "L-theanine",
+        "koicha",
+        "usucha",
+        "shade-grown tea"
+      ]
+    },
+    {
+      "start": "00:31:00",
+      "end": "00:35:50",
+      "kind": "content",
+      "title": "Matcha as suspension and food use",
+      "summary": "Hosts discuss matcha as a colloid suspension that separates over time, its use in restaurant dishes, and cost.",
+      "topics": [
+        "matcha colloid",
+        "matcha in cooking",
+        "matcha price"
+      ]
+    },
+    {
+      "start": "00:35:50",
+      "end": "00:36:30",
+      "kind": "ad",
+      "title": "Break",
+      "summary": "Break in the episode before the discussion of preparing tea.",
+      "topics": [
+        "break"
+      ]
+    },
+    {
+      "start": "00:36:30",
+      "end": "00:39:40",
+      "kind": "content",
+      "title": "Preparing tea: loose leaf vs bagged",
+      "summary": "Loose leaf tea is said to be better than bagged tea because bagged CTC dust clumps and water circulates less; water temperatures vary by type, with black tea near boiling and green and white around 170 degrees.",
+      "topics": [
+        "loose leaf tea",
+        "bagged tea",
+        "steeping temperature",
+        "steeping time"
+      ]
+    },
+    {
+      "start": "00:39:40",
+      "end": "00:41:30",
+      "kind": "content",
+      "title": "Iced tea history",
+      "summary": "Iced tea is credited with taking off at the 1904 St. Louis World's Fair, when vendor Richard Blechenden switched to serving cold tea after hot tea failed in the heat; Southern sweet tea is mentioned.",
+      "topics": [
+        "iced tea",
+        "1904 St. Louis World's Fair",
+        "sweet tea"
+      ]
+    },
+    {
+      "start": "00:41:30",
+      "end": "00:45:00",
+      "kind": "content",
+      "title": "Health benefits and antioxidants",
+      "summary": "The hosts say tea's health benefits are not definitively proven, explain free radicals and the free radical theory of aging, and describe antioxidants and catechins, with green tea having the highest catechin concentration.",
+      "topics": [
+        "health benefits of tea",
+        "free radicals",
+        "free radical theory of aging",
+        "antioxidants",
+        "catechins",
+        "EGCG"
+      ]
+    },
+    {
+      "start": "00:45:00",
+      "end": "00:48:31",
+      "kind": "content",
+      "title": "Caffeine content and coffee",
+      "summary": "Tea caffeine levels are compared with coffee, noting coffee has about 80 to 120 milligrams per mug and tea 20 to 60, and the hosts joke about USDA coffee guidance.",
+      "topics": [
+        "caffeine in tea",
+        "caffeine in coffee",
+        "USDA guidelines"
+      ]
+    },
+    {
+      "start": "00:48:31",
+      "end": "00:50:00",
+      "kind": "listener_mail",
+      "title": "Listener mail: left-handedness",
+      "summary": "A listener writes about being forced to use her right hand as a child, and the hosts discuss everyday items that disadvantage left-handed people.",
+      "topics": [
+        "left-handedness",
+        "listener mail",
+        "handedness discrimination"
+      ]
+    },
+    {
+      "start": "00:50:00",
+      "end": "00:51:10",
+      "kind": "listener_mail",
+      "title": "Listener mail sign-off and feedback request",
+      "summary": "Hosts ask listeners for podcast topic ideas and give contact channels.",
+      "topics": [
+        "listener feedback"
+      ]
+    },
+    {
+      "start": "00:51:10",
+      "end": "00:52:00",
+      "kind": "outro",
+      "title": "Outro",
+      "summary": "Closing remarks pointing listeners to the website and contact details.",
+      "topics": [
+        "show contact information"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 24808,
+    "output_tokens": 4335
+  }
+}

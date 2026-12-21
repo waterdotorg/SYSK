@@ -1,0 +1,332 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-12-18_SYSK_Warm_and_Fuzzy_Playlist_How_Fireplaces_Work_57min.txt",
+  "title": "SYSK Warm and Fuzzy Playlist: How Fireplaces Work",
+  "date": "2026-12-18",
+  "duration": "57 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-how-fireplaces-work",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/972b782c-77a8-49c7-b802-b51a010abe64/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/972b782c-77a8-49c7-b802-b51a010abe64/transcript?format=TextWithTimestamps&t=1796747209",
+  "summary": "Warm and Fuzzy playlist episode on how fireplaces work, presented as a cozy rerun-style playlist entry. The hosts trace the fireplace's history (hearths from early humans, chimneys in 14th-century Europe, the design largely unchanged for about 700 years), and walk through its parts: hearth, surround, firebox, throat, smoke chamber, smoke shelf, damper, spark arrestor/chimney cap, ash dump, and doors. They explain heat transfer (convection, radiation), negative pressure and the neutral pressure plane, why traditional fireplaces are inefficient and can draw cold air into a room, and efficiency fixes like tubular grates, recirculating fans, glass doors, and wood-burning stoves. They cover choosing and seasoning firewood, starting a fire safely, and alternatives: gas inserts and log sets, vent-free gas, ethanol fireplaces, and electric fireplaces. Safety topics include creosote, chimney fires, chimney inspections, and carbon monoxide detectors. The episode ends with the history of child chimney sweeps in England, the Chimney Sweeps Acts, and the death of George Brewster in 1875, followed by a listener email about grammar.",
+  "episode_kind": "rerun",
+  "rerun_of": "How Fireplaces Work",
+  "topics": [
+    "fireplaces",
+    "how fireplaces work",
+    "fireplace history",
+    "chimney design",
+    "firebox",
+    "smoke shelf",
+    "damper",
+    "spark arrestor",
+    "creosote",
+    "chimney fire",
+    "seasoned firewood",
+    "convection and radiation heat",
+    "neutral pressure plane",
+    "wood-burning stove",
+    "gas fireplace",
+    "ethanol fireplace",
+    "electric fireplace",
+    "tubular grate",
+    "carbon monoxide detector",
+    "chimney sweeps",
+    "child labor history",
+    "Chimney Sweeps Act",
+    "Great Fire of London",
+    "chimney sweep cancer",
+    "grammar listener mail"
+  ],
+  "entities": [
+    {
+      "name": "Ben Franklin",
+      "type": "person"
+    },
+    {
+      "name": "George Brewster",
+      "type": "person"
+    },
+    {
+      "name": "William Weyer",
+      "type": "person"
+    },
+    {
+      "name": "Great Fire of London",
+      "type": "event"
+    },
+    {
+      "name": "Chimney Sweeps Act",
+      "type": "event"
+    },
+    {
+      "name": "Chimney Safety Institute of America",
+      "type": "organization"
+    },
+    {
+      "name": "Vice",
+      "type": "organization"
+    },
+    {
+      "name": "National Association of Home Builders",
+      "type": "organization"
+    },
+    {
+      "name": "Colleen Zaker",
+      "type": "person"
+    },
+    {
+      "name": "England",
+      "type": "place"
+    },
+    {
+      "name": "London",
+      "type": "place"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:01",
+      "end": "00:01:50",
+      "kind": "intro",
+      "title": "Opening banter and live shows",
+      "summary": "Josh introduces the cozy fireplace episode, and the hosts chat about recent live shows in Boston and Washington, D.C.",
+      "topics": [
+        "live shows",
+        "opening banter"
+      ]
+    },
+    {
+      "start": "00:01:50",
+      "end": "00:04:20",
+      "kind": "content",
+      "title": "Early fire use and the origin of the fireplace",
+      "summary": "The hosts discuss early controlled fire use by Homo erectus and hearths from as long as a million years ago, then note that the modern fireplace is about 700 years old and its general design has changed little since.",
+      "topics": [
+        "early fire use",
+        "Homo erectus",
+        "hearth",
+        "chimney history",
+        "14th century chimneys"
+      ]
+    },
+    {
+      "start": "00:04:20",
+      "end": "00:11:00",
+      "kind": "content",
+      "title": "Fireplace inefficiency, air pollution, and personal anecdotes",
+      "summary": "The hosts discuss Ben Franklin's complaints about fireplace design, the waste and air pollution of wood fires, respiratory risks, house fire statistics, and the NAHB survey showing most homebuyers still want fireplaces. Chuck describes his 1935 house with an unusable fireplace.",
+      "topics": [
+        "fireplace inefficiency",
+        "air pollution",
+        "particulate matter",
+        "house fires",
+        "homebuyer survey",
+        "Ben Franklin"
+      ]
+    },
+    {
+      "start": "00:11:00",
+      "end": "00:17:15",
+      "kind": "content",
+      "title": "Parts of a fireplace",
+      "summary": "The hosts describe the fireplace's components: hearth, surround, firebox, throat, smoke chamber, smoke shelf, damper, chimney damper, spark arrestor and chimney cap, ash dump, and glass or screen doors.",
+      "topics": [
+        "fireplace parts",
+        "hearth",
+        "firebox",
+        "smoke shelf",
+        "damper",
+        "spark arrestor",
+        "chimney cap",
+        "ash dump"
+      ]
+    },
+    {
+      "start": "00:17:15",
+      "end": "00:17:42",
+      "kind": "content",
+      "title": "Break",
+      "summary": "Brief mid-episode break before the physics discussion.",
+      "topics": [
+        "break"
+      ]
+    },
+    {
+      "start": "00:17:42",
+      "end": "00:23:12",
+      "kind": "content",
+      "title": "Physics of draft, heat transfer, and air pressure",
+      "summary": "The hosts explain the two challenges of a fire (avoiding house fires and keeping smoke out of the room), how drafts work because heat rises, and the difference between conduction, convection, and radiation. They discuss negative pressure pulling cold air into the house.",
+      "topics": [
+        "draft",
+        "convection",
+        "radiation",
+        "conduction",
+        "negative pressurization",
+        "heat transfer physics"
+      ]
+    },
+    {
+      "start": "00:23:12",
+      "end": "00:26:20",
+      "kind": "content",
+      "title": "Traditional fireplaces versus wood-burning stoves",
+      "summary": "The hosts compare the air drawn by a traditional fireplace (about 500 liters per minute) with a wood-burning stove (about 20), and discuss stove design, safety, and modern and Swedish designs.",
+      "topics": [
+        "wood-burning stove",
+        "fireplace air consumption",
+        "stove efficiency",
+        "stove safety"
+      ]
+    },
+    {
+      "start": "00:26:20",
+      "end": "00:28:00",
+      "kind": "content",
+      "title": "1970s fireplaces and nostalgia",
+      "summary": "Chuck and Josh reminisce about 1970s orange fireplaces and 1970s house decor such as terrariums and murals.",
+      "topics": [
+        "1970s fireplace",
+        "retro decor",
+        "nostalgia"
+      ]
+    },
+    {
+      "start": "00:28:00",
+      "end": "00:33:30",
+      "kind": "content",
+      "title": "Choosing and seasoning firewood, lighting a fire",
+      "summary": "The hosts cover hardwood versus softwood, seasoning firewood (hollow sound test, moisture around 20 percent), grates and andirons, kindling, and why accelerants are dangerous. They explain the neutral pressure plane and how opening a window can help prevent smoke backdrafts.",
+      "topics": [
+        "firewood",
+        "seasoned wood",
+        "hardwood vs softwood",
+        "grate and andirons",
+        "kindling",
+        "neutral pressure plane",
+        "smoke backdraft"
+      ]
+    },
+    {
+      "start": "00:33:30",
+      "end": "00:37:04",
+      "kind": "content",
+      "title": "Efficiency upgrades: tubular grates and recirculating fans",
+      "summary": "The hosts describe tubular grates, enclosed versions, and recirculator fans, along with glass doors that cut heat loss. They note that open fireplaces tend to lose more heat than they produce.",
+      "topics": [
+        "tubular grate",
+        "fireplace recirculator",
+        "glass fireplace doors",
+        "fireplace efficiency"
+      ]
+    },
+    {
+      "start": "00:37:15",
+      "end": "00:41:20",
+      "kind": "content",
+      "title": "Gas fireplaces, gas logs, and vent-free units",
+      "summary": "Chuck's mom converted her wood fireplace to gas logs. The hosts discuss gas fireplace efficiency with outdoor air intake, vent-free gas units and concerns about oxygen depletion and moisture, and Josh's objection to vent-free designs.",
+      "topics": [
+        "gas fireplace",
+        "gas logs",
+        "vent-free gas fireplace",
+        "gas inserts"
+      ]
+    },
+    {
+      "start": "00:41:20",
+      "end": "00:43:20",
+      "kind": "content",
+      "title": "Ethanol and electric fireplaces",
+      "summary": "The hosts describe ethanol fireplaces, such as the ones in hotel lounges, and electric fireplaces that simulate a fire. Josh notes electric fireplaces still produce emissions at the power plant.",
+      "topics": [
+        "ethanol fireplace",
+        "electric fireplace",
+        "emissions"
+      ]
+    },
+    {
+      "start": "00:43:20",
+      "end": "00:46:08",
+      "kind": "content",
+      "title": "Fireplace safety, inspections, and creosote",
+      "summary": "The hosts advise on carbon monoxide detectors, fire extinguishers, and carpet and spark hazards. They discuss annual chimney inspections, creosote buildup, chimney fires, chimney sweeps, and creosote or chimney sweep logs.",
+      "topics": [
+        "carbon monoxide detector",
+        "chimney inspection",
+        "creosote",
+        "chimney fire",
+        "chimney sweep log",
+        "fireplace safety"
+      ]
+    },
+    {
+      "start": "00:46:08",
+      "end": "00:50:30",
+      "kind": "content",
+      "title": "History of child chimney sweeps",
+      "summary": "The hosts describe how after the Great Fire of London children were apprenticed to sweep chimneys, the soot trade, working conditions, and health harms including chimney sweep's cancer (scrotal carcinoma) and deformed bones.",
+      "topics": [
+        "child labor",
+        "chimney sweeps",
+        "Great Fire of London",
+        "chimney sweep's cancer",
+        "soot trade"
+      ]
+    },
+    {
+      "start": "00:50:30",
+      "end": "00:53:46",
+      "kind": "content",
+      "title": "Chimney Sweeps Acts and George Brewster's death",
+      "summary": "The hosts cover positional asphyxia in chimneys, the Chimney Sweeps Act of 1788 setting a minimum age of eight, the 1840 Act raising the age to 21 (not enforced until 1875), and the 1875 death of George Brewster, which led to William Weyer's manslaughter conviction.",
+      "topics": [
+        "Chimney Sweeps Act",
+        "positional asphyxia",
+        "George Brewster",
+        "William Weyer",
+        "child labor reform"
+      ]
+    },
+    {
+      "start": "00:53:46",
+      "end": "00:54:12",
+      "kind": "outro",
+      "title": "Closing remarks and search pointer",
+      "summary": "The hosts close the fireplace discussion and point listeners to HowStuffWorks for more on fireplaces.",
+      "topics": [
+        "closing",
+        "fireplace search"
+      ]
+    },
+    {
+      "start": "00:54:12",
+      "end": "00:56:08",
+      "kind": "listener_mail",
+      "title": "Listener mail: grammar police",
+      "summary": "Listener Colleen Zaker writes about prescriptivist and descriptivist views of grammar rules, and the hosts thank her.",
+      "topics": [
+        "grammar",
+        "listener mail",
+        "prescriptivism",
+        "descriptivism"
+      ]
+    },
+    {
+      "start": "00:56:08",
+      "end": "00:57:00",
+      "kind": "outro",
+      "title": "Sign-off and contact information",
+      "summary": "The hosts give social media and email contact information and sign off.",
+      "topics": [
+        "contact information",
+        "sign-off"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 26571,
+    "output_tokens": 3841
+  }
+}

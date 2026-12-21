@@ -1,0 +1,450 @@
+{
+  "profile_version": 2,
+  "model": "claude-haiku-5-5",
+  "filename": "SYSK_2026-12-15_The_Story_of_Insulin_Canada_FTW_44min.txt",
+  "title": "The Story of Insulin: Canada FTW!",
+  "date": "2026-12-15",
+  "duration": "44 minutes",
+  "episode_url": "https://omny.fm/shows/stuff-you-should-know-1/the-story-of-insulin-canada-ftw",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/3440db75-66c0-4903-88b8-b50401709ff3/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+  "transcript_url": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/3440db75-66c0-4903-88b8-b50401709ff3/transcript?format=TextWithTimestamps&t=1794868077",
+  "summary": "Josh and Chuck (with the iHeart intro voice) tell the story of how insulin was discovered at the University of Toronto in 1921-1923, prompted by listener Kristen Dinscher. They cover pre-insulin understanding of diabetes (urine attracting dogs, starvation diets), the pancreas research of Minkowski and von Mering and the islets of Langerhans, Frederick Banting's idea to tie off pancreatic ducts, his work with John James Macleod, Charles Best, Edward Noble, and later James Bertram Collip, the dog experiments, the first human treatment on Leonard Thompson and Elizabeth Hughes, the rivalry and bad blood, the patent dispute and $1 sale to the University of Toronto, Eli Lilly's commercial production, the 1923 Nobel Prize and prize-money sharing, Banting's death in a 1942 plane crash, the animal-based insulin era, and the 1982 synthetic E. coli insulin. The episode ends with a listener mail segment correcting Madonna's birthplace and a Canned Heat mistake.",
+  "episode_kind": "full_episode",
+  "rerun_of": null,
+  "topics": [
+    "insulin discovery",
+    "insulin history",
+    "Frederick Banting",
+    "Charles Best",
+    "John James Macleod",
+    "James Bertram Collip",
+    "University of Toronto insulin",
+    "diabetes history",
+    "pancreas research",
+    "islets of Langerhans",
+    "Eli Lilly insulin",
+    "insulin patent",
+    "Nobel Prize 1923 physiology or medicine",
+    "animal experimentation dogs",
+    "Leonard Thompson",
+    "synthetic insulin 1982",
+    "Canadian medical history",
+    "listener mail"
+  ],
+  "entities": [
+    {
+      "name": "Frederick Banting",
+      "type": "person"
+    },
+    {
+      "name": "Charles Herbert Best",
+      "type": "person"
+    },
+    {
+      "name": "John James Macleod",
+      "type": "person"
+    },
+    {
+      "name": "James Bertram Collip",
+      "type": "person"
+    },
+    {
+      "name": "Edward Clark Noble",
+      "type": "person"
+    },
+    {
+      "name": "Leonard Thompson",
+      "type": "person"
+    },
+    {
+      "name": "Elizabeth Hughes",
+      "type": "person"
+    },
+    {
+      "name": "Oskar Minkowski",
+      "type": "person"
+    },
+    {
+      "name": "Josef von Mering",
+      "type": "person"
+    },
+    {
+      "name": "Paul Langerhans",
+      "type": "person"
+    },
+    {
+      "name": "Moses Barron",
+      "type": "person"
+    },
+    {
+      "name": "Kristen Dinscher",
+      "type": "person"
+    },
+    {
+      "name": "Madonna",
+      "type": "person"
+    },
+    {
+      "name": "Celine Dion",
+      "type": "person"
+    },
+    {
+      "name": "University of Toronto",
+      "type": "organization"
+    },
+    {
+      "name": "Eli Lilly",
+      "type": "organization"
+    },
+    {
+      "name": "Connaught Laboratories",
+      "type": "organization"
+    },
+    {
+      "name": "Insulin",
+      "type": "other"
+    },
+    {
+      "name": "Islets of Langerhans",
+      "type": "other"
+    },
+    {
+      "name": "Canned Heat",
+      "type": "organization"
+    },
+    {
+      "name": "Nobel Prize in Physiology or Medicine",
+      "type": "event"
+    }
+  ],
+  "segments": [
+    {
+      "start": "00:00:01",
+      "end": "00:02:04",
+      "kind": "intro",
+      "title": "Opening and listener idea",
+      "summary": "Hosts introduce the episode, thank listener Kristen Dinscher for the idea, and issue a trigger warning about animal research on dogs.",
+      "topics": [
+        "trigger warning",
+        "listener suggestion",
+        "Canadian insulin story"
+      ]
+    },
+    {
+      "start": "00:02:04",
+      "end": "00:04:24",
+      "kind": "content",
+      "title": "Pre-insulin understanding of diabetes",
+      "summary": "Overview of how insulin works and how diabetes was observed historically, including urine attracting dogs and excess urinary sugar, plus the 1880s discovery of pancreatic cell clusters.",
+      "topics": [
+        "diabetes history",
+        "insulin function",
+        "pancreas",
+        "islets of Langerhans"
+      ]
+    },
+    {
+      "start": "00:04:24",
+      "end": "00:05:56",
+      "kind": "content",
+      "title": "German pancreas experiments and the name insulin",
+      "summary": "Minkowski and von Mering removed a dog's pancreas to link it to diabetes; early extract experiments were inconsistent; World War I disrupted European research; the name insulin derives from the Latin for island.",
+      "topics": [
+        "Minkowski and von Mering",
+        "pancreatectomy dogs",
+        "World War I research disruption",
+        "origin of the word insulin"
+      ]
+    },
+    {
+      "start": "00:05:56",
+      "end": "00:07:15",
+      "kind": "content",
+      "title": "Early pancreatic extract attempts",
+      "summary": "Researchers squeezed pancreas juices and injected them into diabetic dogs with mixed results, and treatment at the time relied on severe food restriction.",
+      "topics": [
+        "pancreatic extract",
+        "early diabetes treatment",
+        "starvation diet"
+      ]
+    },
+    {
+      "start": "00:07:15",
+      "end": "00:08:48",
+      "kind": "content",
+      "title": "Frederick Banting's background",
+      "summary": "Banting's biography: born 1891 in Alliston, Ontario, farm boy, studied medicine, served in World War I, set up a surgical practice in London, Ontario, and taught.",
+      "topics": [
+        "Frederick Banting biography",
+        "Alliston Ontario",
+        "medical education"
+      ]
+    },
+    {
+      "start": "00:08:48",
+      "end": "00:11:08",
+      "kind": "content",
+      "title": "Banting's idea and joining Macleod's lab",
+      "summary": "In 1920 Banting read a paper by Moses Barron on duct blockage and proposed tying off the pancreatic duct to kill acinar cells. He approached Macleod at the University of Toronto, who offered lab space, an assistant and dogs for the summer.",
+      "topics": [
+        "tying pancreatic duct",
+        "Moses Barron",
+        "Macleod lab offer",
+        "acini"
+      ]
+    },
+    {
+      "start": "00:11:08",
+      "end": "00:12:59",
+      "kind": "content",
+      "title": "Best and Noble join; serial killer joke",
+      "summary": "Charles Best and Edward Noble were assigned as research assistants; Best and Banting ended up working together. The hosts digress into full-name jokes about serial killers.",
+      "topics": [
+        "Charles Best",
+        "Edward Noble",
+        "research team roles",
+        "digression"
+      ]
+    },
+    {
+      "start": "00:12:59",
+      "end": "00:15:02",
+      "kind": "content",
+      "title": "Summer 1921 dog experiments",
+      "summary": "Banting and Best learned surgical techniques, lost many dogs, bought stray dogs, and in July 1921 saw blood glucose drop in a diabetic dog after an extract injection. They named the substance insulin after debate over 'Isleton'.",
+      "topics": [
+        "1921 dog experiments",
+        "blood glucose reduction",
+        "naming insulin",
+        "stray dogs"
+      ]
+    },
+    {
+      "start": "00:15:02",
+      "end": "00:15:29",
+      "kind": "ad",
+      "title": "Break",
+      "summary": "Ad break.",
+      "topics": [
+        "ad break"
+      ]
+    },
+    {
+      "start": "00:15:29",
+      "end": "00:18:27",
+      "kind": "content",
+      "title": "Macleod returns and the first public presentations",
+      "summary": "Macleod returned from summer travel skeptical of the findings, leading to friction. Macleod helped improve extraction with an acid-alcohol method, and took over a November 14 and December 30 presentation, with the barn-side slide anecdote.",
+      "topics": [
+        "Macleod skepticism",
+        "acid alcohol extraction",
+        "public presentations 1921",
+        "rivalry"
+      ]
+    },
+    {
+      "start": "00:18:27",
+      "end": "00:21:04",
+      "kind": "content",
+      "title": "Long-term dog experiments and calf fetuses",
+      "summary": "Dog Marjorie survived 70 days after pancreas removal. Due to dog shortages, the team turned to calf fetal pancreases. An August 1921 mistake using whole pancreases worked, leading them to abandon the duct-tying method.",
+      "topics": [
+        "Marjorie the dog",
+        "calf fetal pancreas",
+        "duct ligation abandoned",
+        "toxicity tests"
+      ]
+    },
+    {
+      "start": "00:21:04",
+      "end": "00:23:34",
+      "kind": "content",
+      "title": "James Bertram Collip joins and rivalry grows",
+      "summary": "Collip, a purification specialist, joined the team on Banting's suggestion and improved large-scale purification. Banting grew suspicious that Macleod and Collip were allied, and competition intensified.",
+      "topics": [
+        "James Bertram Collip",
+        "purification",
+        "lab rivalry"
+      ]
+    },
+    {
+      "start": "00:23:34",
+      "end": "00:25:33",
+      "kind": "content",
+      "title": "First human treatment: Leonard Thompson",
+      "summary": "The first clinical use on 14-year-old Leonard Thompson: Banting's early purified insulin had weak effect, Collip's version worked strongly and his blood sugar dropped from 520 to 120. Thompson lived about 13 years and died of pneumonia in 1935.",
+      "topics": [
+        "Leonard Thompson",
+        "first human insulin treatment",
+        "clinical trial 1922"
+      ]
+    },
+    {
+      "start": "00:25:33",
+      "end": "00:27:12",
+      "kind": "content",
+      "title": "Elizabeth Hughes, Collip's secret method and Connaught deal",
+      "summary": "Elizabeth Hughes was an early patient who lived to 73 on insulin. Collip developed a further purification method shared only with Macleod, causing a fight. The four signed an agreement with Connaught Laboratories.",
+      "topics": [
+        "Elizabeth Hughes",
+        "Connaught Laboratories",
+        "bad blood"
+      ]
+    },
+    {
+      "start": "00:27:12",
+      "end": "00:28:15",
+      "kind": "content",
+      "title": "University of Toronto hands off production to Eli Lilly",
+      "summary": "Publications followed. The University of Toronto stepped back from large-scale production, and Eli Lilly in Indianapolis took over, using rail delivery of calf fetuses to its depot.",
+      "topics": [
+        "Eli Lilly",
+        "insulin mass production",
+        "Indianapolis"
+      ]
+    },
+    {
+      "start": "00:28:15",
+      "end": "00:28:47",
+      "kind": "ad",
+      "title": "Break",
+      "summary": "Ad break.",
+      "topics": [
+        "ad break"
+      ]
+    },
+    {
+      "start": "00:28:47",
+      "end": "00:31:23",
+      "kind": "content",
+      "title": "Patent dispute and the $1 sale",
+      "summary": "Collip threatened to patent the work; Banting and Macleod objected. Best and Banting filed a Canadian patent sold to the University of Toronto for $1 (about $19.27 today). A US patent was refiled after a 1912 German insulin patent issue, granted January 1923, and techniques were published openly.",
+      "topics": [
+        "insulin patent",
+        "University of Toronto patent",
+        "$1 sale",
+        "open publication"
+      ]
+    },
+    {
+      "start": "00:31:23",
+      "end": "00:32:04",
+      "kind": "content",
+      "title": "Global insulin production by 1923",
+      "summary": "Hosts note that by the end of 1923 companies around the world were producing insulin, as the patents were not kept secret.",
+      "topics": [
+        "global insulin production",
+        "insulin access"
+      ]
+    },
+    {
+      "start": "00:32:04",
+      "end": "00:32:54",
+      "kind": "content",
+      "title": "Movie casting banter",
+      "summary": "Hosts jokingly cast actors to play Macleod, Banting, and others in a movie about the discovery.",
+      "topics": [
+        "movie casting joke"
+      ]
+    },
+    {
+      "start": "00:32:54",
+      "end": "00:35:26",
+      "kind": "content",
+      "title": "Eli Lilly pricing, animal insulin, and the 'belongs to the world' quote",
+      "summary": "Eli Lilly gave insulin free to hospitals for a year, then charged; it earned about $19.7 million in the first year after. Animal pancreases from cattle and pigs were used; a synthetic version came in 1982; the US stopped animal insulin in 2006. The 'insulin belongs to the world' quote is probably from a 1959 children's biography.",
+      "topics": [
+        "Eli Lilly profits",
+        "animal-derived insulin",
+        "insulin belongs to the world quote",
+        "synthetic insulin"
+      ]
+    },
+    {
+      "start": "00:35:26",
+      "end": "00:37:35",
+      "kind": "content",
+      "title": "Nobel Prize 1923 and prize sharing",
+      "summary": "Banting and Macleod won the 1923 Nobel Prize in Physiology or Medicine. Banting shared half his money with Best; Macleod shared with Collip. Other scientists like Paulescu were mentioned as possibly deserving credit.",
+      "topics": [
+        "Nobel Prize 1923",
+        "prize money sharing",
+        "Paulescu"
+      ]
+    },
+    {
+      "start": "00:37:35",
+      "end": "00:39:18",
+      "kind": "content",
+      "title": "Later lives of the researchers",
+      "summary": "Banting worked on anti-blackout flight suits for pilots and died in a 1942 plane crash in Newfoundland after bandaging a fellow passenger. Banting and Collip reconciled; Best earned his medical degree and researched anticoagulants and died in 1978; Macleod returned to Scotland and died in 1935.",
+      "topics": [
+        "Banting death plane crash",
+        "Best anticoagulants",
+        "Macleod death",
+        "Collip later life"
+      ]
+    },
+    {
+      "start": "00:39:18",
+      "end": "00:40:02",
+      "kind": "content",
+      "title": "Controversy over dog experiments",
+      "summary": "Hosts note contemporaries objected to the dog experiments, and that insulin produced from those experiments now also helps dogs with diabetes.",
+      "topics": [
+        "animal welfare",
+        "dog experiments controversy",
+        "veterinary insulin"
+      ]
+    },
+    {
+      "start": "00:40:02",
+      "end": "00:40:57",
+      "kind": "content",
+      "title": "Synthetic insulin via E. coli",
+      "summary": "The US and other countries moved away from animal insulin after 1982, when human insulin was first produced synthetically by bacteria (E. coli) carrying the insulin gene.",
+      "topics": [
+        "recombinant insulin",
+        "E. coli insulin",
+        "synthetic insulin 1982"
+      ]
+    },
+    {
+      "start": "00:40:57",
+      "end": "00:41:08",
+      "kind": "outro",
+      "title": "Wrap-up",
+      "summary": "Hosts wrap up the insulin discussion and thank Kristen, the researchers, and Livia for help.",
+      "topics": [
+        "wrap-up"
+      ]
+    },
+    {
+      "start": "00:41:08",
+      "end": "00:43:36",
+      "kind": "listener_mail",
+      "title": "Listener mail corrections",
+      "summary": "Chuck corrects that Madonna was raised in Michigan, not Queens, and that Canned Heat (not Country Joe and the Fish) recorded the song 'On the Road Again'. Josh and Chuck discuss Madonna versus Celine Dion, and the hosts ask listeners to send corrections gently.",
+      "topics": [
+        "listener mail",
+        "Madonna",
+        "Canned Heat",
+        "corrections"
+      ]
+    },
+    {
+      "start": "00:43:36",
+      "end": "00:44:00",
+      "kind": "outro",
+      "title": "Sign-off",
+      "summary": "Production credit and closing announcement from iHeartRadio.",
+      "topics": [
+        "sign-off"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 17669,
+    "output_tokens": 5130
+  }
+}
